@@ -1,0 +1,11 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,12,2026_12_NO_CIN,2026-11-29 13:00,CIN,NO,Home,1602.0,1398.1,10.1,0.81,0.7867,-545.0,415.0,0.8131,9.5,2026-11-28 16:07:47,0,Joe Burrow,0,,12,Tyler Shough,0,,12,90,10.1,0.81
+qb,2026,12,2026_12_BAL_HOU,2026-11-29 13:00,HOU,BAL,Home,1540.0,1448.1,5.6,0.6911,0.6686,-322.0,260.0,0.7331,6.5,2026-11-28 16:07:47,0,C.J. Stroud,0,,12,Tyler Huntley,1,injured reserve,12,90,9.2,0.7897
+qb,2026,12,2026_12_NYG_IND,2026-11-29 13:00,IND,NYG,Home,1382.6,1492.2,-2.5,0.4122,0.4052,219.0,-263.0,0.302,-5.5,2026-11-28 16:07:47,0,Daniel Jones,0,,12,J.J. McCarthy,0,,12,90,-2.5,0.4122
+qb,2026,12,2026_12_TEN_JAX,2026-11-29 13:00,JAX,TEN,Home,1630.6,1287.3,15.7,0.9049,0.8866,-970.0,640.0,0.8703,14.0,2026-11-28 16:07:47,0,Trevor Lawrence,0,,12,Cam Ward,0,,12,90,15.7,0.9049
+qb,2026,12,2026_12_NYJ_MIA,2026-11-29 13:00,MIA,NYJ,Home,1354.2,1347.9,2.2,0.5776,0.56,213.0,-259.0,0.3069,-5.5,2026-11-28 16:07:47,0,Malik Willis,1,injured reserve,12,Geno Smith,0,,12,90,-1.4,0.4489
+qb,2026,12,2026_12_ATL_MIN,2026-11-29 13:00,MIN,ATL,Home,1598.1,1422.1,9.0,0.7841,0.7605,-309.0,252.0,0.7267,7.0,2026-11-28 16:07:47,0,Kyler Murray,0,,12,Michael Penix Jr.,0,,12,90,9.0,0.7841
+qb,2026,12,2026_12_NE_LAC,2026-11-29 16:05,LAC,NE,Home,1382.8,1526.0,-3.8,0.3663,0.3624,130.0,-154.0,0.4176,-3.0,2026-11-28 16:07:47,0,Justin Herbert,1,out,12,Drake Maye,1,out,12,90,-3.8,0.3663
+qb,2026,12,2026_12_WAS_ARI,2026-11-29 16:25,ARI,WAS,Home,1361.1,1458.9,-2.0,0.4288,0.4206,281.0,-350.0,0.2523,-6.5,2026-11-28 16:07:47,0,Jacoby Brissett,0,,12,Jayden Daniels,0,,12,90,-2.0,0.4288
+qb,2026,12,2026_12_SEA_SF,2026-11-29 16:25,SF,SEA,Home,1675.9,1626.3,3.9,0.6368,0.6163,104.0,-122.0,0.4715,-1.5,2026-11-28 16:07:47,0,Brock Purdy,1,out,12,Sam Darnold,0,,12,90,0.3,0.5109
+qb,2026,12,2026_12_LV_CLE,2026-11-29 20:20,CLE,LV,Home,1463.4,1389.4,4.9,0.6686,0.6468,-236.0,195.0,0.6745,4.5,2026-11-28 16:07:47,0,Deshaun Watson,0,,12,Kirk Cousins,0,,12,90,4.9,0.6686

@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Nov 28, 2026 4:08 PM ET",
+  "generated": "Nov 29, 2026 2:14 PM ET",
   "current_week": 12
  },
  "teams": {
@@ -8549,7 +8549,7 @@ window.SITE_DATA = {
      "our_line": "MIN \u22129.0",
      "expected_margin": 9.0,
      "vegas_line_at_lock": "MIN \u22127.0",
-     "closing_line": null,
+     "closing_line": "MIN \u22126.5",
      "big_gap": false,
      "home_side": {
       "team": "MIN",
@@ -8593,7 +8593,7 @@ window.SITE_DATA = {
      "our_line": "HOU \u22129.2",
      "expected_margin": 9.2,
      "vegas_line_at_lock": "HOU \u22126.5",
-     "closing_line": null,
+     "closing_line": "HOU \u22126.5",
      "big_gap": false,
      "home_side": {
       "team": "HOU",
@@ -8646,7 +8646,7 @@ window.SITE_DATA = {
      "our_line": "CIN \u221210.1",
      "expected_margin": 10.1,
      "vegas_line_at_lock": "CIN \u221210.0",
-     "closing_line": null,
+     "closing_line": "CIN \u22129.5",
      "big_gap": false,
      "home_side": {
       "team": "CIN",
@@ -8687,7 +8687,7 @@ window.SITE_DATA = {
      "our_line": "NYG \u22122.5",
      "expected_margin": 2.5,
      "vegas_line_at_lock": "NYG \u22126.5",
-     "closing_line": null,
+     "closing_line": "NYG \u22124.5",
      "big_gap": false,
      "home_side": {
       "team": "IND",
@@ -8731,7 +8731,7 @@ window.SITE_DATA = {
      "our_line": "NYJ \u22121.4",
      "expected_margin": 1.4,
      "vegas_line_at_lock": "NYJ \u22123.5",
-     "closing_line": null,
+     "closing_line": "NYJ \u22126.5",
      "big_gap": false,
      "home_side": {
       "team": "MIA",
@@ -8781,7 +8781,7 @@ window.SITE_DATA = {
      "our_line": "JAX \u221215.7",
      "expected_margin": 15.7,
      "vegas_line_at_lock": "JAX \u221214.5",
-     "closing_line": null,
+     "closing_line": "JAX \u221213.5",
      "big_gap": false,
      "home_side": {
       "team": "JAX",

@@ -1,0 +1,2 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,12,2026_12_CAR_TB,2026-11-30 20:15,TB,CAR,Home,1484.8,1455.8,3.1,0.609,0.5897,-170.0,143.0,0.6047,3.0,2026-11-29 16:24:42,0,Baker Mayfield,0,,12,Bryce Young,0,,12,90,3.1,0.609

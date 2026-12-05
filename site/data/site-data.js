@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 4, 2026 2:43 PM ET",
+  "generated": "Dec 5, 2026 2:15 PM ET",
   "current_week": 13
  },
  "teams": {
@@ -9314,7 +9314,14 @@ window.SITE_DATA = {
       "home": 7,
       "away": 11
      },
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "NO",
+       "player": "Tyler Shough",
+       "reason": "out",
+       "in_pick": false
+      }
+     ]
     },
     {
      "game_id": "2026_13_JAX_CHI",
@@ -9619,7 +9626,14 @@ window.SITE_DATA = {
       "home": 7,
       "away": 10
      },
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "NE",
+       "player": "Drake Maye",
+       "reason": "out",
+       "in_pick": false
+      }
+     ]
     },
     {
      "game_id": "2026_13_CAR_MIN",

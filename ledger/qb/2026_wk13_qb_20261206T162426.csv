@@ -1,0 +1,2 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,13,2026_13_DAL_SEA,2026-12-07 20:15,SEA,DAL,Home,1616.7,1459.2,8.2,0.7654,0.7417,-329.0,265.0,0.7368,7.0,2026-12-06 16:24:26,0,Sam Darnold,0,,13,Dak Prescott,0,,13,90,8.2,0.7654

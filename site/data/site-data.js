@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 5, 2026 4:22 PM ET",
+  "generated": "Dec 6, 2026 2:17 PM ET",
   "current_week": 13
  },
  "teams": {
@@ -9192,7 +9192,7 @@ window.SITE_DATA = {
      "our_line": "CIN \u22128.3",
      "expected_margin": 8.3,
      "vegas_line_at_lock": "CIN \u22127.0",
-     "closing_line": null,
+     "closing_line": "CIN \u22127.0",
      "big_gap": false,
      "home_side": {
       "team": "CLE",
@@ -9242,7 +9242,7 @@ window.SITE_DATA = {
      "our_line": "DET \u22126.4",
      "expected_margin": 6.4,
      "vegas_line_at_lock": "DET \u22124.5",
-     "closing_line": null,
+     "closing_line": "DET \u22126.5",
      "big_gap": false,
      "home_side": {
       "team": "ATL",
@@ -9286,7 +9286,7 @@ window.SITE_DATA = {
      "our_line": "GB \u22127.5",
      "expected_margin": 7.5,
      "vegas_line_at_lock": "GB \u22125.5",
-     "closing_line": null,
+     "closing_line": "GB \u22126.5",
      "big_gap": false,
      "home_side": {
       "team": "NO",
@@ -9339,7 +9339,7 @@ window.SITE_DATA = {
      "our_line": "CHI \u22122.6",
      "expected_margin": 2.6,
      "vegas_line_at_lock": "CHI \u22123.0",
-     "closing_line": null,
+     "closing_line": "CHI \u22123.0",
      "big_gap": false,
      "home_side": {
       "team": "CHI",
@@ -9383,7 +9383,7 @@ window.SITE_DATA = {
      "our_line": "TB \u22125.4",
      "expected_margin": 5.4,
      "vegas_line_at_lock": "TB \u22126.5",
-     "closing_line": null,
+     "closing_line": "TB \u22126.0",
      "big_gap": false,
      "home_side": {
       "team": "TB",
@@ -9424,7 +9424,7 @@ window.SITE_DATA = {
      "our_line": "SF \u22125.3",
      "expected_margin": 5.3,
      "vegas_line_at_lock": "SF \u22126.5",
-     "closing_line": null,
+     "closing_line": "SF \u22127.0",
      "big_gap": false,
      "home_side": {
       "team": "NYG",
@@ -9465,7 +9465,7 @@ window.SITE_DATA = {
      "our_line": "WAS \u22125.9",
      "expected_margin": 5.9,
      "vegas_line_at_lock": "WAS \u22123.5",
-     "closing_line": null,
+     "closing_line": "WAS \u22123.5",
      "big_gap": false,
      "home_side": {
       "team": "TEN",

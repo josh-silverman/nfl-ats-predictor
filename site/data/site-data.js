@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 9, 2026 11:22 PM ET",
+  "generated": "Dec 10, 2026 3:22 AM ET",
   "current_week": 14
  },
  "teams": {
@@ -9854,7 +9854,12 @@ window.SITE_DATA = {
     "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/b795a5b5735425190ea5ea6c14523d61d1e43e1f",
     "text": "Locked Wed Dec 9, 11:21 PM ET, before kickoff"
    },
-   "qb_lock": null,
+   "qb_lock": {
+    "locked": true,
+    "before_kickoff": true,
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/f8a347d5ef05ddf899f08965924e7375061591c8",
+    "text": "QB update locked Thu Dec 10, 3:22 AM ET, before kickoff"
+   },
    "games": [
     {
      "game_id": "2026_14_MIN_NE",
@@ -9863,15 +9868,15 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Thu Dec 10 \u00b7 8:15 PM ET",
      "day_group": "Thursday night",
-     "p_home": 0.485,
+     "p_home": 0.36,
      "p_vegas_home": 0.332,
      "favorite": "MIN",
-     "confidence": "Toss-up",
-     "our_line": "MIN \u22120.4",
-     "expected_margin": 0.4,
+     "confidence": "Lean",
+     "our_line": "MIN \u22124.0",
+     "expected_margin": 4.0,
      "vegas_line_at_lock": "MIN \u22124.5",
      "closing_line": null,
-     "big_gap": true,
+     "big_gap": false,
      "home_side": {
       "team": "NE",
       "rank": 13,
@@ -9888,14 +9893,23 @@ window.SITE_DATA = {
       "home_rating": 1564,
       "away_rating": 1622,
       "home_field": 48,
-      "qb_pts": 0,
-      "qb_teams": [],
-      "edge": -10
+      "qb_pts": 90,
+      "qb_teams": [
+       "NE"
+      ],
+      "edge": -100
      },
      "result": null,
      "qb_adjusted": true,
      "rest": null,
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "NE",
+       "player": "Drake Maye",
+       "reason": "out",
+       "in_pick": true
+      }
+     ]
     },
     {
      "game_id": "2026_14_ATL_CLE",
@@ -10612,7 +10626,7 @@ window.SITE_DATA = {
     "losses": 2.2,
     "playoff": 1.0,
     "division": 0.998,
-    "top_seed": 0.87
+    "top_seed": 0.869
    }
   },
   {
@@ -10631,8 +10645,8 @@ window.SITE_DATA = {
     "wins": 13.5,
     "losses": 3.5,
     "playoff": 1.0,
-    "division": 0.982,
-    "top_seed": 0.641
+    "division": 0.985,
+    "top_seed": 0.64
    }
   },
   {
@@ -10651,8 +10665,8 @@ window.SITE_DATA = {
     "wins": 13.1,
     "losses": 3.9,
     "playoff": 0.984,
-    "division": 0.491,
-    "top_seed": 0.093
+    "division": 0.469,
+    "top_seed": 0.091
    }
   },
   {
@@ -10670,9 +10684,9 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.0,
     "losses": 5.0,
-    "playoff": 0.942,
-    "division": 0.209,
-    "top_seed": 0.024
+    "playoff": 0.94,
+    "division": 0.203,
+    "top_seed": 0.023
    }
   },
   {
@@ -10690,7 +10704,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.2,
     "losses": 6.8,
-    "playoff": 0.476,
+    "playoff": 0.474,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -10710,9 +10724,9 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.3,
     "losses": 4.7,
-    "playoff": 0.977,
+    "playoff": 0.978,
     "division": 0.485,
-    "top_seed": 0.218
+    "top_seed": 0.22
    }
   },
   {
@@ -10724,15 +10738,15 @@ window.SITE_DATA = {
    "next": {
     "opp": "NE",
     "home": false,
-    "p_win": 0.515
+    "p_win": 0.64
    },
    "bye": false,
    "odds": {
-    "wins": 12.1,
-    "losses": 4.9,
-    "playoff": 0.968,
-    "division": 0.297,
-    "top_seed": 0.014
+    "wins": 12.2,
+    "losses": 4.8,
+    "playoff": 0.974,
+    "division": 0.326,
+    "top_seed": 0.017
    }
   },
   {
@@ -10750,7 +10764,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.2,
     "losses": 4.8,
-    "playoff": 0.97,
+    "playoff": 0.971,
     "division": 0.514,
     "top_seed": 0.075
    }
@@ -10770,9 +10784,9 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.3,
     "losses": 5.7,
-    "playoff": 0.966,
+    "playoff": 0.968,
     "division": 0.943,
-    "top_seed": 0.024
+    "top_seed": 0.023
    }
   },
   {
@@ -10790,7 +10804,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.7,
     "losses": 7.3,
-    "playoff": 0.439,
+    "playoff": 0.438,
     "division": 0.002,
     "top_seed": 0.0
    }
@@ -10810,9 +10824,9 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.3,
     "losses": 5.7,
-    "playoff": 0.914,
+    "playoff": 0.919,
     "division": 0.448,
-    "top_seed": 0.024
+    "top_seed": 0.023
    }
   },
   {
@@ -10830,7 +10844,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.2,
     "losses": 5.8,
-    "playoff": 0.885,
+    "playoff": 0.891,
     "division": 0.444,
     "top_seed": 0.016
    }
@@ -10844,15 +10858,15 @@ window.SITE_DATA = {
    "next": {
     "opp": "MIN",
     "home": true,
-    "p_win": 0.485
+    "p_win": 0.36
    },
    "bye": false,
    "odds": {
-    "wins": 9.8,
-    "losses": 7.2,
-    "playoff": 0.715,
-    "division": 0.018,
-    "top_seed": 0.003
+    "wins": 9.7,
+    "losses": 7.3,
+    "playoff": 0.681,
+    "division": 0.015,
+    "top_seed": 0.002
    }
   },
   {
@@ -10890,7 +10904,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.9,
     "losses": 9.1,
-    "playoff": 0.078,
+    "playoff": 0.08,
     "division": 0.057,
     "top_seed": 0.0
    }
@@ -10910,8 +10924,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.8,
     "losses": 7.2,
-    "playoff": 0.832,
-    "division": 0.828,
+    "playoff": 0.833,
+    "division": 0.829,
     "top_seed": 0.0
    }
   },
@@ -10930,7 +10944,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.5,
     "losses": 7.5,
-    "playoff": 0.456,
+    "playoff": 0.473,
     "division": 0.107,
     "top_seed": 0.0
    }
@@ -10990,8 +11004,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.6,
     "losses": 9.4,
-    "playoff": 0.146,
-    "division": 0.142,
+    "playoff": 0.145,
+    "division": 0.141,
     "top_seed": 0.0
    }
   },
@@ -11066,7 +11080,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.3,
     "losses": 9.7,
-    "playoff": 0.031,
+    "playoff": 0.032,
     "division": 0.001,
     "top_seed": 0.0
    }

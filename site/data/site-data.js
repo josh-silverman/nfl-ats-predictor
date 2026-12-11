@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 10, 2026 3:22 AM ET",
+  "generated": "Dec 10, 2026 11:24 PM ET",
   "current_week": 14
  },
  "teams": {
@@ -9875,7 +9875,7 @@ window.SITE_DATA = {
      "our_line": "MIN \u22124.0",
      "expected_margin": 4.0,
      "vegas_line_at_lock": "MIN \u22124.5",
-     "closing_line": null,
+     "closing_line": "MIN \u22124.5",
      "big_gap": false,
      "home_side": {
       "team": "NE",

@@ -1,0 +1,12 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,14,2026_14_TB_BAL,2026-12-13 13:00,BAL,TB,Home,1440.1,1460.6,1.1,0.5394,0.524,-137.0,116.0,0.5553,2.5,2026-12-12 05:11:39,0,Jacoby Brissett,0,,14,Baker Mayfield,0,,14,90,1.1,0.5394
+qb,2026,14,2026_14_NO_CAR,2026-12-13 13:00,CAR,NO,Home,1479.2,1371.5,6.2,0.7101,0.6871,-246.0,203.0,0.683,5.5,2026-12-12 05:11:39,0,Bryce Young,0,,14,Tyler Shough,1,out,14,90,9.8,0.8044
+qb,2026,14,2026_14_ATL_CLE,2026-12-13 13:00,CLE,ATL,Home,1484.3,1399.8,5.3,0.6819,0.6597,-172.0,145.0,0.6077,3.0,2026-12-12 05:11:39,0,Deshaun Watson,1,injured reserve,14,Michael Penix Jr.,1,injured reserve,14,90,5.3,0.6819
+qb,2026,14,2026_14_TEN_DET,2026-12-13 13:00,DET,TEN,Home,1631.6,1313.9,14.6,0.8914,0.8719,-620.0,456.0,0.8272,10.0,2026-12-12 05:11:39,0,Jared Goff,0,,14,Cam Ward,0,,14,90,14.6,0.8914
+qb,2026,14,2026_14_CHI_MIA,2026-12-13 13:00,MIA,CHI,Home,1317.4,1676.5,-12.4,0.143,0.1509,890.0,-1580.0,0.097,-15.5,2026-12-12 05:11:39,0,Kyle McCord,0,,14,Caleb Williams,0,,14,90,-12.4,0.143
+qb,2026,14,2026_14_DEN_NYJ,2026-12-13 13:00,NYJ,DEN,Home,1377.3,1626.0,-8.0,0.2395,0.2435,133.0,-158.0,0.412,-3.0,2026-12-12 05:11:39,0,Geno Smith,0,,14,Bo Nix,0,,14,90,-8.0,0.2395
+qb,2026,14,2026_14_IND_PHI,2026-12-13 13:00,PHI,IND,Home,1418.8,1369.7,3.9,0.6363,0.6158,-152.0,128.0,0.579,3.0,2026-12-12 05:11:39,0,Joe Milton III,0,,14,Daniel Jones,0,,14,90,3.9,0.6363
+qb,2026,14,2026_14_HOU_WAS,2026-12-13 13:00,WAS,HOU,Home,1447.7,1537.7,-1.7,0.4398,0.4309,135.0,-160.0,0.4088,-3.0,2026-12-12 05:11:39,0,Jayden Daniels,0,,14,C.J. Stroud,0,,14,90,-1.7,0.4398
+qb,2026,14,2026_14_LAC_LV,2026-12-13 16:05,LV,LAC,Home,1409.1,1346.9,4.4,0.6534,0.6321,-173.0,146.0,0.6092,3.0,2026-12-12 05:11:39,0,Kirk Cousins,0,,14,Justin Herbert,0,,14,90,4.4,0.6534
+qb,2026,14,2026_14_NYG_SEA,2026-12-13 16:25,SEA,NYG,Home,1630.8,1490.7,7.5,0.7471,0.7234,-460.0,357.0,0.7896,9.5,2026-12-12 05:11:39,0,Sam Darnold,0,,14,J.J. McCarthy,0,,14,90,7.5,0.7471
+qb,2026,14,2026_14_LA_SF,2026-12-13 16:25,SF,LA,Home,1699.9,1607.1,5.6,0.6923,0.6697,-266.0,219.0,0.6987,5.5,2026-12-12 05:11:39,0,Brock Purdy,0,,14,Matthew Stafford,0,,14,90,5.6,0.6923

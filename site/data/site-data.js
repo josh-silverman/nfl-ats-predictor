@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 11, 2026 11:11 PM ET",
+  "generated": "Dec 12, 2026 5:11 AM ET",
   "current_week": 14
  },
  "teams": {
@@ -9857,8 +9857,8 @@ window.SITE_DATA = {
    "qb_lock": {
     "locked": true,
     "before_kickoff": true,
-    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/f8a347d5ef05ddf899f08965924e7375061591c8",
-    "text": "QB update locked Thu Dec 10, 3:22 AM ET, before kickoff"
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/b3d75123035680befbd3b8f7e86001e64766f0bc",
+    "text": "QB update locked Sat Dec 12, 5:11 AM ET, before kickoff"
    },
    "games": [
     {
@@ -9924,12 +9924,12 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Sun Dec 13 \u00b7 1:00 PM ET",
      "day_group": "Sunday early",
-     "p_home": 0.561,
+     "p_home": 0.682,
      "p_vegas_home": 0.616,
      "favorite": "CLE",
-     "confidence": "Lean",
-     "our_line": "CLE \u22121.7",
-     "expected_margin": 1.7,
+     "confidence": "Favored",
+     "our_line": "CLE \u22125.3",
+     "expected_margin": 5.3,
      "vegas_line_at_lock": "CLE \u22123.0",
      "closing_line": null,
      "big_gap": false,
@@ -9951,9 +9951,10 @@ window.SITE_DATA = {
       "home_field": 48,
       "qb_pts": 90,
       "qb_teams": [
-       "CLE"
+       "CLE",
+       "ATL"
       ],
-      "edge": 42
+      "edge": 132
      },
      "result": null,
      "qb_adjusted": true,
@@ -9969,7 +9970,7 @@ window.SITE_DATA = {
        "team": "ATL",
        "player": "Michael Penix Jr.",
        "reason": "injured reserve",
-       "in_pick": false
+       "in_pick": true
       }
      ]
     },
@@ -10194,12 +10195,12 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Sun Dec 13 \u00b7 1:00 PM ET",
      "day_group": "Sunday early",
-     "p_home": 0.71,
+     "p_home": 0.804,
      "p_vegas_home": 0.683,
      "favorite": "CAR",
-     "confidence": "Favored",
-     "our_line": "CAR \u22126.2",
-     "expected_margin": 6.2,
+     "confidence": "High confidence",
+     "our_line": "CAR \u22129.8",
+     "expected_margin": 9.8,
      "vegas_line_at_lock": "CAR \u22125.5",
      "closing_line": null,
      "big_gap": false,
@@ -10219,14 +10220,23 @@ window.SITE_DATA = {
       "home_rating": 1479,
       "away_rating": 1372,
       "home_field": 48,
-      "qb_pts": 0,
-      "qb_teams": [],
-      "edge": 156
+      "qb_pts": 90,
+      "qb_teams": [
+       "NO"
+      ],
+      "edge": 246
      },
      "result": null,
      "qb_adjusted": true,
      "rest": null,
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "NO",
+       "player": "Tyler Shough",
+       "reason": "out",
+       "in_pick": true
+      }
+     ]
     },
     {
      "game_id": "2026_14_TB_BAL",
@@ -10703,7 +10713,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.0,
     "losses": 5.0,
-    "playoff": 0.938,
+    "playoff": 0.937,
     "division": 0.199,
     "top_seed": 0.025
    }
@@ -10740,7 +10750,7 @@ window.SITE_DATA = {
     "wins": 12.6,
     "losses": 4.4,
     "playoff": 0.992,
-    "division": 0.374,
+    "division": 0.373,
     "top_seed": 0.02
    }
   },
@@ -10759,7 +10769,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.3,
     "losses": 4.7,
-    "playoff": 0.978,
+    "playoff": 0.977,
     "division": 0.498,
     "top_seed": 0.222
    }
@@ -10779,7 +10789,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.2,
     "losses": 4.8,
-    "playoff": 0.974,
+    "playoff": 0.972,
     "division": 0.501,
     "top_seed": 0.071
    }
@@ -10799,7 +10809,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.3,
     "losses": 5.7,
-    "playoff": 0.97,
+    "playoff": 0.969,
     "division": 0.943,
     "top_seed": 0.02
    }
@@ -10839,8 +10849,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.3,
     "losses": 5.7,
-    "playoff": 0.931,
-    "division": 0.447,
+    "playoff": 0.926,
+    "division": 0.437,
     "top_seed": 0.022
    }
   },
@@ -10859,8 +10869,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.2,
     "losses": 5.8,
-    "playoff": 0.902,
-    "division": 0.444,
+    "playoff": 0.897,
+    "division": 0.436,
     "top_seed": 0.016
    }
   },
@@ -10875,7 +10885,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.3,
     "losses": 7.7,
-    "playoff": 0.608,
+    "playoff": 0.585,
     "division": 0.003,
     "top_seed": 0.0
    }
@@ -10915,7 +10925,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.9,
     "losses": 9.1,
-    "playoff": 0.085,
+    "playoff": 0.082,
     "division": 0.057,
     "top_seed": 0.0
    }
@@ -10935,8 +10945,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.7,
     "losses": 7.3,
-    "playoff": 0.823,
-    "division": 0.821,
+    "playoff": 0.82,
+    "division": 0.817,
     "top_seed": 0.0
    }
   },
@@ -10949,14 +10959,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "ATL",
     "home": true,
-    "p_win": 0.561
+    "p_win": 0.682
    },
    "bye": false,
    "odds": {
-    "wins": 9.5,
-    "losses": 7.5,
-    "playoff": 0.511,
-    "division": 0.109,
+    "wins": 9.6,
+    "losses": 7.4,
+    "playoff": 0.552,
+    "division": 0.127,
     "top_seed": 0.0
    }
   },
@@ -10969,14 +10979,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "NO",
     "home": true,
-    "p_win": 0.71
+    "p_win": 0.804
    },
    "bye": false,
    "odds": {
-    "wins": 8.5,
-    "losses": 8.5,
-    "playoff": 0.8,
-    "division": 0.8,
+    "wins": 8.6,
+    "losses": 8.4,
+    "playoff": 0.838,
+    "division": 0.838,
     "top_seed": 0.0
    }
   },
@@ -10995,8 +11005,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 6.6,
     "losses": 10.4,
-    "playoff": 0.134,
-    "division": 0.134,
+    "playoff": 0.116,
+    "division": 0.116,
     "top_seed": 0.0
    }
   },
@@ -11015,8 +11025,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.6,
     "losses": 9.4,
-    "playoff": 0.153,
-    "division": 0.15,
+    "playoff": 0.156,
+    "division": 0.153,
     "top_seed": 0.0
    }
   },
@@ -11031,8 +11041,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 6.5,
     "losses": 10.5,
-    "playoff": 0.023,
-    "division": 0.023,
+    "playoff": 0.024,
+    "division": 0.024,
     "top_seed": 0.0
    }
   },
@@ -11091,7 +11101,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.3,
     "losses": 9.7,
-    "playoff": 0.035,
+    "playoff": 0.033,
     "division": 0.001,
     "top_seed": 0.0
    }
@@ -11105,14 +11115,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "CLE",
     "home": false,
-    "p_win": 0.439
+    "p_win": 0.318
    },
    "bye": false,
    "odds": {
-    "wins": 5.2,
-    "losses": 11.8,
-    "playoff": 0.046,
-    "division": 0.046,
+    "wins": 5.1,
+    "losses": 11.9,
+    "playoff": 0.033,
+    "division": 0.033,
     "top_seed": 0.0
    }
   },
@@ -11131,7 +11141,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 5.4,
     "losses": 11.6,
-    "playoff": 0.002,
+    "playoff": 0.001,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -11145,14 +11155,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "CAR",
     "home": false,
-    "p_win": 0.29
+    "p_win": 0.196
    },
    "bye": false,
    "odds": {
-    "wins": 5.0,
-    "losses": 12.0,
-    "playoff": 0.021,
-    "division": 0.021,
+    "wins": 4.9,
+    "losses": 12.1,
+    "playoff": 0.014,
+    "division": 0.014,
     "top_seed": 0.0
    }
   },

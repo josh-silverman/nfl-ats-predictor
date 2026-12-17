@@ -1,0 +1,2 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,15,2026_15_SF_LAC,2026-12-17 20:15,LAC,SF,Home,1390.7,1716.0,-11.1,0.1685,0.1757,460.0,-620.0,0.1718,-10.0,2026-12-17 13:31:55,0,Justin Herbert,0,,15,Brock Purdy,0,,15,90,-11.1,0.1685

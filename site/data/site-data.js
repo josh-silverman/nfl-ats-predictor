@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 18, 2026 11:47 AM ET",
+  "generated": "Dec 18, 2026 1:14 PM ET",
   "current_week": 15
  },
  "teams": {
@@ -10632,8 +10632,8 @@ window.SITE_DATA = {
    "qb_lock": {
     "locked": true,
     "before_kickoff": true,
-    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/46c7589c85f7480bda9c112b3532b0cab9e1239e",
-    "text": "QB update locked Thu Dec 17, 1:32 PM ET, before kickoff"
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/a4dbd4552f655d33121c753ff9d78f0b8739c848",
+    "text": "QB update locked Fri Dec 18, 1:14 PM ET, before kickoff"
    },
    "games": [
     {

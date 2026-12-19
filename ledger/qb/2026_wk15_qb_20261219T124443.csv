@@ -1,0 +1,13 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,15,2026_15_CIN_CAR,2026-12-20 13:00,CAR,CIN,Home,1494.8,1593.6,-2.0,0.4275,0.4194,154.0,-184.0,0.378,-3.5,2026-12-19 12:44:43,0,Bryce Young,0,,15,Joe Burrow,0,,15,90,-2.0,0.4275
+qb,2026,15,2026_15_MIA_GB,2026-12-20 13:00,GB,MIA,Home,1543.6,1312.6,11.2,0.8329,0.8102,-980.0,650.0,0.8719,14.0,2026-12-19 12:44:43,0,Jordan Love,0,,15,Kyle McCord,0,,15,90,11.2,0.8329
+qb,2026,15,2026_15_JAX_HOU,2026-12-20 13:00,HOU,JAX,Home,1521.9,1635.0,-2.6,0.4073,0.4006,-206.0,172.0,0.6468,3.5,2026-12-19 12:44:43,0,C.J. Stroud,0,,15,Trevor Lawrence,1,out,15,90,1.0,0.5357
+qb,2026,15,2026_15_CLE_NYG,2026-12-20 13:00,NYG,CLE,Home,1475.0,1500.6,0.9,0.5323,0.5173,-151.0,127.0,0.5773,3.0,2026-12-19 12:44:43,0,J.J. McCarthy,0,,15,Deshaun Watson,1,injured reserve,15,90,4.5,0.6564
+qb,2026,15,2026_15_BAL_PIT,2026-12-20 13:00,PIT,BAL,Home,1568.1,1432.5,7.3,0.7421,0.7185,-141.0,119.0,0.5617,2.5,2026-12-19 12:44:43,0,Aaron Rodgers,0,,15,Jacoby Brissett,0,,15,90,7.3,0.7421
+qb,2026,15,2026_15_NO_TB,2026-12-20 13:00,TB,NO,Home,1468.2,1355.9,6.4,0.7156,0.6925,-301.0,245.0,0.7214,6.5,2026-12-19 12:44:43,0,Baker Mayfield,0,,15,Tyler Shough,1,out,15,90,10.0,0.8086
+qb,2026,15,2026_15_IND_TEN,2026-12-20 13:00,TEN,IND,Home,1310.0,1414.0,-2.2,0.4201,0.4125,100.0,-118.0,0.4802,-1.5,2026-12-19 12:44:43,0,Cam Ward,0,,15,Daniel Jones,0,,15,90,-2.2,0.4201
+qb,2026,15,2026_15_ATL_WAS,2026-12-20 13:00,WAS,ATL,Home,1463.5,1383.6,5.1,0.6762,0.6542,-257.0,212.0,0.6919,5.5,2026-12-19 12:44:43,0,Jayden Daniels,0,,15,Michael Penix Jr.,1,injured reserve,15,90,8.7,0.7781
+qb,2026,15,2026_15_NYJ_ARI,2026-12-20 16:05,ARI,NYJ,Home,1348.8,1372.5,1.0,0.5349,0.5197,198.0,-239.0,0.3225,-5.5,2026-12-19 12:44:43,0,Jacoby Brissett,0,,15,Geno Smith,0,,15,90,1.0,0.5349
+qb,2026,15,2026_15_DAL_LA,2026-12-20 16:25,LA,DAL,Home,1591.0,1445.1,7.8,0.7533,0.7297,-207.0,173.0,0.648,3.5,2026-12-19 12:44:43,0,Matthew Stafford,0,,15,Dak Prescott,0,,15,90,7.8,0.7533
+qb,2026,15,2026_15_DEN_LV,2026-12-20 16:25,LV,DEN,Home,1365.3,1630.9,-8.7,0.2223,0.2273,250.0,-308.0,0.2746,-7.0,2026-12-19 12:44:43,0,Fernando Mendoza,0,,15,Bo Nix,0,,15,90,-8.7,0.2223
+qb,2026,15,2026_15_DET_MIN,2026-12-20 20:20,MIN,DET,Home,1629.2,1635.5,1.7,0.5598,0.5432,-207.0,173.0,0.648,4.5,2026-12-19 12:44:43,0,Kirk Cousins,0,,15,Jared Goff,0,,15,90,1.7,0.5598

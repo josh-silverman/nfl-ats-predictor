@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 18, 2026 1:14 PM ET",
+  "generated": "Dec 19, 2026 10:54 AM ET",
   "current_week": 15
  },
  "teams": {
@@ -11027,7 +11027,14 @@ window.SITE_DATA = {
      "result": null,
      "qb_adjusted": true,
      "rest": null,
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "JAX",
+       "player": "Trevor Lawrence",
+       "reason": "out",
+       "in_pick": false
+      }
+     ]
     },
     {
      "game_id": "2026_15_MIA_GB",
@@ -11109,7 +11116,14 @@ window.SITE_DATA = {
      "result": null,
      "qb_adjusted": true,
      "rest": null,
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "NO",
+       "player": "Tyler Shough",
+       "reason": "out",
+       "in_pick": false
+      }
+     ]
     },
     {
      "game_id": "2026_15_NYJ_ARI",

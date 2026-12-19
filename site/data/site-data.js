@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 19, 2026 10:54 AM ET",
+  "generated": "Dec 19, 2026 12:45 PM ET",
   "current_week": 15
  },
  "teams": {
@@ -10632,8 +10632,8 @@ window.SITE_DATA = {
    "qb_lock": {
     "locked": true,
     "before_kickoff": true,
-    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/a4dbd4552f655d33121c753ff9d78f0b8739c848",
-    "text": "QB update locked Fri Dec 18, 1:14 PM ET, before kickoff"
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/856bd0c87a4cd3c6db0e4867c3291dde418d2847",
+    "text": "QB update locked Sat Dec 19, 12:44 PM ET, before kickoff"
    },
    "games": [
     {
@@ -10995,15 +10995,15 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Sun Dec 20 \u00b7 1:00 PM ET",
      "day_group": "Sunday early",
-     "p_home": 0.407,
+     "p_home": 0.536,
      "p_vegas_home": 0.584,
-     "favorite": "JAX",
-     "confidence": "Lean",
-     "our_line": "JAX \u22122.6",
-     "expected_margin": 2.6,
+     "favorite": "HOU",
+     "confidence": "Toss-up",
+     "our_line": "HOU \u22121.0",
+     "expected_margin": 1.0,
      "vegas_line_at_lock": "HOU \u22123.0",
      "closing_line": null,
-     "big_gap": true,
+     "big_gap": false,
      "home_side": {
       "team": "HOU",
       "rank": 15,
@@ -11020,9 +11020,11 @@ window.SITE_DATA = {
       "home_rating": 1522,
       "away_rating": 1635,
       "home_field": 48,
-      "qb_pts": 0,
-      "qb_teams": [],
-      "edge": -65
+      "qb_pts": 90,
+      "qb_teams": [
+       "JAX"
+      ],
+      "edge": 25
      },
      "result": null,
      "qb_adjusted": true,
@@ -11032,7 +11034,7 @@ window.SITE_DATA = {
        "team": "JAX",
        "player": "Trevor Lawrence",
        "reason": "out",
-       "in_pick": false
+       "in_pick": true
       }
      ]
     },
@@ -11084,12 +11086,12 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Sun Dec 20 \u00b7 1:00 PM ET",
      "day_group": "Sunday early",
-     "p_home": 0.716,
+     "p_home": 0.809,
      "p_vegas_home": 0.748,
      "favorite": "TB",
-     "confidence": "Favored",
-     "our_line": "TB \u22126.4",
-     "expected_margin": 6.4,
+     "confidence": "High confidence",
+     "our_line": "TB \u221210.0",
+     "expected_margin": 10.0,
      "vegas_line_at_lock": "TB \u22126.5",
      "closing_line": null,
      "big_gap": false,
@@ -11109,9 +11111,11 @@ window.SITE_DATA = {
       "home_rating": 1468,
       "away_rating": 1356,
       "home_field": 48,
-      "qb_pts": 0,
-      "qb_teams": [],
-      "edge": 160
+      "qb_pts": 90,
+      "qb_teams": [
+       "NO"
+      ],
+      "edge": 250
      },
      "result": null,
      "qb_adjusted": true,
@@ -11121,7 +11125,7 @@ window.SITE_DATA = {
        "team": "NO",
        "player": "Tyler Shough",
        "reason": "out",
-       "in_pick": false
+       "in_pick": true
       }
      ]
     },
@@ -11486,7 +11490,7 @@ window.SITE_DATA = {
     "losses": 3.1,
     "playoff": 1.0,
     "division": 0.999,
-    "top_seed": 0.679
+    "top_seed": 0.683
    }
   },
   {
@@ -11524,7 +11528,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.6,
     "losses": 6.4,
-    "playoff": 0.64,
+    "playoff": 0.641,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -11544,7 +11548,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.1,
     "losses": 4.9,
-    "playoff": 0.971,
+    "playoff": 0.972,
     "division": 0.196,
     "top_seed": 0.007
    }
@@ -11558,15 +11562,15 @@ window.SITE_DATA = {
    "next": {
     "opp": "HOU",
     "home": false,
-    "p_win": 0.593
+    "p_win": 0.464
    },
    "bye": false,
    "odds": {
-    "wins": 11.8,
-    "losses": 5.2,
-    "playoff": 0.997,
-    "division": 0.996,
-    "top_seed": 0.019
+    "wins": 11.6,
+    "losses": 5.4,
+    "playoff": 0.996,
+    "division": 0.995,
+    "top_seed": 0.014
    }
   },
   {
@@ -11626,7 +11630,7 @@ window.SITE_DATA = {
     "losses": 5.3,
     "playoff": 0.967,
     "division": 0.664,
-    "top_seed": 0.01
+    "top_seed": 0.011
    }
   },
   {
@@ -11664,7 +11668,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.2,
     "losses": 7.8,
-    "playoff": 0.301,
+    "playoff": 0.299,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -11684,7 +11688,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.8,
     "losses": 6.2,
-    "playoff": 0.875,
+    "playoff": 0.876,
     "division": 0.197,
     "top_seed": 0.0
    }
@@ -11704,7 +11708,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.4,
     "losses": 7.6,
-    "playoff": 0.585,
+    "playoff": 0.581,
     "division": 0.001,
     "top_seed": 0.0
    }
@@ -11738,14 +11742,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "JAX",
     "home": true,
-    "p_win": 0.407
+    "p_win": 0.536
    },
    "bye": false,
    "odds": {
-    "wins": 7.3,
-    "losses": 9.7,
-    "playoff": 0.007,
-    "division": 0.004,
+    "wins": 7.4,
+    "losses": 9.6,
+    "playoff": 0.008,
+    "division": 0.005,
     "top_seed": 0.0
    }
   },
@@ -11764,7 +11768,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.9,
     "losses": 7.1,
-    "playoff": 0.627,
+    "playoff": 0.63,
     "division": 0.139,
     "top_seed": 0.0
    }
@@ -11784,8 +11788,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 8.8,
     "losses": 8.2,
-    "playoff": 0.882,
-    "division": 0.882,
+    "playoff": 0.868,
+    "division": 0.868,
     "top_seed": 0.0
    }
   },
@@ -11804,8 +11808,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.6,
     "losses": 7.4,
-    "playoff": 0.705,
-    "division": 0.7,
+    "playoff": 0.703,
+    "division": 0.698,
     "top_seed": 0.0
    }
   },
@@ -11818,14 +11822,14 @@ window.SITE_DATA = {
    "next": {
     "opp": "NO",
     "home": true,
-    "p_win": 0.716
+    "p_win": 0.809
    },
    "bye": false,
    "odds": {
-    "wins": 7.3,
-    "losses": 9.7,
-    "playoff": 0.114,
-    "division": 0.112,
+    "wins": 7.4,
+    "losses": 9.6,
+    "playoff": 0.129,
+    "division": 0.126,
     "top_seed": 0.0
    }
   },
@@ -11842,10 +11846,10 @@ window.SITE_DATA = {
    },
    "bye": false,
    "odds": {
-    "wins": 8.3,
-    "losses": 8.7,
-    "playoff": 0.286,
-    "division": 0.283,
+    "wins": 8.4,
+    "losses": 8.6,
+    "playoff": 0.288,
+    "division": 0.285,
     "top_seed": 0.0
    }
   },
@@ -12014,12 +12018,12 @@ window.SITE_DATA = {
    "next": {
     "opp": "TB",
     "home": false,
-    "p_win": 0.284
+    "p_win": 0.191
    },
    "bye": false,
    "odds": {
-    "wins": 4.7,
-    "losses": 12.3,
+    "wins": 4.6,
+    "losses": 12.4,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0

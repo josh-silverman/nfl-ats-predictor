@@ -7,7 +7,7 @@ It started as an attempt to beat the point spread. Rigorous testing showed publi
 > **Live site: [josh-silverman.github.io/nfl-ats-predictor](https://josh-silverman.github.io/nfl-ats-predictor/)** shows this week's picks, the live record, and power rankings with playoff odds (10,000 simulated seasons; at midseason in 2019–2025, teams given 75%+ made it 84% of the time).
 
 <!-- live:start -->
-> **Live 2026 (auto-updated Dec 16, 2026):** 129 decided games so far (Weeks 6–14 complete): the headline pick (QB-adjusted Elo from Week 8) picked **67.4%** of winners; the betting market at our lock time picked **69.8%**. Log loss vs. that market: +0.0071 [-0.0231, +0.0394] (positive = the market was better). S4 (≥ 8 locked weeks scored): ✅ met (9 weeks). Details: [`reports/live_2026.md`](reports/live_2026.md).
+> **Live 2026 (auto-updated Dec 22, 2026):** 144 decided games so far (Weeks 6–15 complete): the headline pick (QB-adjusted Elo from Week 8) picked **65.3%** of winners; the betting market at our lock time picked **68.1%**. Log loss vs. that market: +0.0030 [-0.0290, +0.0357] (positive = the market was better). S4 (≥ 8 locked weeks scored): ✅ met (10 weeks). Details: [`reports/live_2026.md`](reports/live_2026.md).
 <!-- live:end -->
 
 ## Headline results (walk-forward 2019–2025, 1,865 games, 95% bootstrap CIs)

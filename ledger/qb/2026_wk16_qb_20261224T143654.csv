@@ -1,0 +1,2 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,16,2026_16_HOU_PHI,2026-12-24 20:15,PHI,HOU,Home,1365.9,1506.5,-3.7,0.3697,0.3656,244.0,-300.0,0.2793,-6.5,2026-12-24 14:36:54,0,Joe Milton III,1,injured reserve,16,C.J. Stroud,0,,16,90,-7.3,0.259

@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 23, 2026 2:39 PM ET",
+  "generated": "Dec 24, 2026 12:44 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -11488,7 +11488,14 @@ window.SITE_DATA = {
      "result": null,
      "qb_adjusted": true,
      "rest": null,
-     "qb_out": []
+     "qb_out": [
+      {
+       "team": "PHI",
+       "player": "Joe Milton III",
+       "reason": "injured reserve",
+       "in_pick": false
+      }
+     ]
     },
     {
      "game_id": "2026_16_GB_CHI",

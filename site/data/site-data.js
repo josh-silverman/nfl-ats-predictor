@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 24, 2026 12:44 PM ET",
+  "generated": "Dec 24, 2026 2:37 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -11447,7 +11447,12 @@ window.SITE_DATA = {
     "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/8c643b0f4f2e62ed41283afa4a9f61a9069f38b1",
     "text": "Locked Wed Dec 23, 2:39 PM ET, before kickoff"
    },
-   "qb_lock": null,
+   "qb_lock": {
+    "locked": true,
+    "before_kickoff": true,
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/418491089bb7fec3d6b6648557661e6e8c6cf063",
+    "text": "QB update locked Thu Dec 24, 2:37 PM ET, before kickoff"
+   },
    "games": [
     {
      "game_id": "2026_16_HOU_PHI",
@@ -11456,12 +11461,12 @@ window.SITE_DATA = {
      "neutral": false,
      "kickoff": "Thu Dec 24 \u00b7 8:15 PM ET",
      "day_group": "Thursday night",
-     "p_home": 0.37,
+     "p_home": 0.259,
      "p_vegas_home": 0.248,
      "favorite": "HOU",
-     "confidence": "Lean",
-     "our_line": "HOU \u22123.7",
-     "expected_margin": 3.7,
+     "confidence": "Favored",
+     "our_line": "HOU \u22127.3",
+     "expected_margin": 7.3,
      "vegas_line_at_lock": "HOU \u22127.0",
      "closing_line": null,
      "big_gap": false,
@@ -11481,9 +11486,11 @@ window.SITE_DATA = {
       "home_rating": 1366,
       "away_rating": 1506,
       "home_field": 48,
-      "qb_pts": 0,
-      "qb_teams": [],
-      "edge": -93
+      "qb_pts": 90,
+      "qb_teams": [
+       "PHI"
+      ],
+      "edge": -183
      },
      "result": null,
      "qb_adjusted": true,
@@ -11493,7 +11500,7 @@ window.SITE_DATA = {
        "team": "PHI",
        "player": "Joe Milton III",
        "reason": "injured reserve",
-       "in_pick": false
+       "in_pick": true
       }
      ]
     },
@@ -12275,7 +12282,7 @@ window.SITE_DATA = {
     "losses": 1.6,
     "playoff": 1.0,
     "division": 1.0,
-    "top_seed": 0.979
+    "top_seed": 0.98
    }
   },
   {
@@ -12295,7 +12302,7 @@ window.SITE_DATA = {
     "losses": 4.2,
     "playoff": 0.991,
     "division": 0.406,
-    "top_seed": 0.011
+    "top_seed": 0.01
    }
   },
   {
@@ -12393,7 +12400,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 12.0,
     "losses": 5.0,
-    "playoff": 0.987,
+    "playoff": 0.988,
     "division": 0.151,
     "top_seed": 0.0
    }
@@ -12513,7 +12520,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.3,
     "losses": 7.7,
-    "playoff": 0.063,
+    "playoff": 0.062,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12547,12 +12554,12 @@ window.SITE_DATA = {
    "next": {
     "opp": "PHI",
     "home": false,
-    "p_win": 0.63
+    "p_win": 0.741
    },
    "bye": false,
    "odds": {
-    "wins": 6.8,
-    "losses": 10.2,
+    "wins": 6.9,
+    "losses": 10.1,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12573,8 +12580,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.0,
     "losses": 7.0,
-    "playoff": 0.957,
-    "division": 0.957,
+    "playoff": 0.958,
+    "division": 0.958,
     "top_seed": 0.0
    }
   },
@@ -12613,8 +12620,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 7.5,
     "losses": 9.5,
-    "playoff": 0.043,
-    "division": 0.043,
+    "playoff": 0.042,
+    "division": 0.042,
     "top_seed": 0.0
    }
   },
@@ -12787,12 +12794,12 @@ window.SITE_DATA = {
    "next": {
     "opp": "HOU",
     "home": true,
-    "p_win": 0.37
+    "p_win": 0.259
    },
    "bye": false,
    "odds": {
-    "wins": 4.7,
-    "losses": 12.3,
+    "wins": 4.6,
+    "losses": 12.4,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0

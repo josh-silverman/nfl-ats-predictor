@@ -1,0 +1,5 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,16,2026_16_BUF_DEN,2026-12-25 16:30,DEN,BUF,Home,1633.7,1723.5,-1.7,0.4401,0.4311,142.0,-169.0,0.3968,-3.0,2026-12-25 14:23:54,0,Bo Nix,0,,16,Josh Allen,0,,16,90,-1.7,0.4401
+qb,2026,16,2026_16_LA_SEA,2026-12-25 20:15,SEA,LA,Home,1655.1,1600.5,4.1,0.6436,0.6228,-197.0,165.0,0.6374,3.5,2026-12-25 14:23:54,0,Sam Darnold,0,,16,Matthew Stafford,0,,16,90,4.1,0.6436
+qb,2026,16,2026_16_CIN_IND,2026-12-26 16:30,IND,CIN,Home,1390.9,1555.4,-4.7,0.3383,0.3363,320.0,-405.0,0.2289,-8.5,2026-12-25 14:23:54,0,Daniel Jones,0,,16,Joe Burrow,0,,16,90,-4.7,0.3383
+qb,2026,16,2026_16_WAS_MIN,2026-12-26 20:00,MIN,WAS,Home,1613.4,1453.6,8.3,0.7679,0.7442,-328.0,265.0,0.7366,7.0,2026-12-25 14:23:54,0,Kirk Cousins,0,,16,Jayden Daniels,0,,16,90,8.3,0.7679

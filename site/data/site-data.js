@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 25, 2026 12:45 PM ET",
+  "generated": "Dec 25, 2026 2:24 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -11450,8 +11450,8 @@ window.SITE_DATA = {
    "qb_lock": {
     "locked": true,
     "before_kickoff": true,
-    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/418491089bb7fec3d6b6648557661e6e8c6cf063",
-    "text": "QB update locked Thu Dec 24, 2:37 PM ET, before kickoff"
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/bb8f209a13394efcf3cea7b76764bc886728886e",
+    "text": "QB update locked Fri Dec 25, 2:24 PM ET, before kickoff"
    },
    "games": [
     {
@@ -11524,7 +11524,7 @@ window.SITE_DATA = {
      "our_line": "CHI \u22126.5",
      "expected_margin": 6.5,
      "vegas_line_at_lock": "CHI \u22123.5",
-     "closing_line": null,
+     "closing_line": "CHI \u22123.5",
      "big_gap": false,
      "home_side": {
       "team": "CHI",

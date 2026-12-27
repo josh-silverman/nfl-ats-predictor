@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 26, 2026 1:15 PM ET",
+  "generated": "Dec 27, 2026 12:23 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -11665,7 +11665,7 @@ window.SITE_DATA = {
      "our_line": "CIN \u22124.7",
      "expected_margin": 4.7,
      "vegas_line_at_lock": "CIN \u22127.0",
-     "closing_line": null,
+     "closing_line": "CIN \u22129.5",
      "big_gap": false,
      "home_side": {
       "team": "IND",
@@ -11687,7 +11687,13 @@ window.SITE_DATA = {
       "qb_teams": [],
       "edge": -116
      },
-     "result": null,
+     "result": {
+      "home_score": 23,
+      "away_score": 41,
+      "winner": "CIN",
+      "we_were_right": true,
+      "vegas_was_right": true
+     },
      "qb_adjusted": true,
      "rest": null,
      "qb_out": []
@@ -11706,7 +11712,7 @@ window.SITE_DATA = {
      "our_line": "MIN \u22128.3",
      "expected_margin": 8.3,
      "vegas_line_at_lock": "MIN \u22127.0",
-     "closing_line": null,
+     "closing_line": "MIN \u22127.0",
      "big_gap": false,
      "home_side": {
       "team": "MIN",
@@ -11728,7 +11734,13 @@ window.SITE_DATA = {
       "qb_teams": [],
       "edge": 208
      },
-     "result": null,
+     "result": {
+      "home_score": 10,
+      "away_score": 17,
+      "winner": "WAS",
+      "we_were_right": false,
+      "vegas_was_right": false
+     },
      "qb_adjusted": true,
      "rest": null,
      "qb_out": []
@@ -12180,7 +12192,7 @@ window.SITE_DATA = {
   }
  ],
  "record": {
-  "games": 148,
+  "games": 150,
   "by_week": [
    {
     "week": 6,
@@ -12254,16 +12266,16 @@ window.SITE_DATA = {
    },
    {
     "week": 16,
-    "games": 148,
-    "ours": 98,
-    "vegas": 102,
-    "vegas_games": 148
+    "games": 150,
+    "ours": 99,
+    "vegas": 103,
+    "vegas_games": 150
    }
   ],
   "extra": [
-   "When we disagreed with Vegas by a point or more, the betting line later moved our way in 23 of 43 games where it moved (66 didn't move). About half would mean no edge.",
-   "Honest range for our hit rate so far: 59% to 74% (small samples swing a lot).",
-   "When we gave a team 60%+ to win, we expected about 72% of them to win. 71% did (78 of 110).",
+   "When we disagreed with Vegas by a point or more, the betting line later moved our way in 23 of 44 games where it moved (67 didn't move). About half would mean no edge.",
+   "Honest range for our hit rate so far: 59% to 73% (small samples swing a lot).",
+   "When we gave a team 60%+ to win, we expected about 72% of them to win. 71% did (79 of 112).",
    "Full details: reports/live_2026.md on GitHub."
   ],
   "calibration": [
@@ -12275,15 +12287,15 @@ window.SITE_DATA = {
    },
    {
     "label": "60\u201370%",
-    "games": 51,
-    "expected": 0.651,
-    "actual": 0.569
+    "games": 52,
+    "expected": 0.652,
+    "actual": 0.577
    },
    {
     "label": "70\u201380%",
-    "games": 36,
-    "expected": 0.742,
-    "actual": 0.778
+    "games": 37,
+    "expected": 0.743,
+    "actual": 0.757
    },
    {
     "label": "80%+",
@@ -12327,7 +12339,7 @@ window.SITE_DATA = {
     "losses": 1.6,
     "playoff": 1.0,
     "division": 1.0,
-    "top_seed": 0.975
+    "top_seed": 0.974
    }
   },
   {
@@ -12339,11 +12351,11 @@ window.SITE_DATA = {
    "next": null,
    "bye": false,
    "odds": {
-    "wins": 13.1,
-    "losses": 3.9,
+    "wins": 13.2,
+    "losses": 3.8,
     "playoff": 1.0,
-    "division": 0.452,
-    "top_seed": 0.016
+    "division": 0.624,
+    "top_seed": 0.017
    }
   },
   {
@@ -12357,7 +12369,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.2,
     "losses": 5.8,
-    "playoff": 0.86,
+    "playoff": 0.871,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12378,7 +12390,7 @@ window.SITE_DATA = {
     "wins": 12.7,
     "losses": 4.3,
     "playoff": 1.0,
-    "division": 0.41,
+    "division": 0.376,
     "top_seed": 0.009
    }
   },
@@ -12414,42 +12426,38 @@ window.SITE_DATA = {
     "wins": 12.3,
     "losses": 4.7,
     "playoff": 0.999,
-    "division": 0.882,
+    "division": 0.885,
     "top_seed": 0.0
    }
   },
   {
    "rank": 8,
-   "team": "MIN",
-   "rating": 1613.4,
-   "rank_change": 0,
-   "record": "10-4",
-   "next": {
-    "opp": "WAS",
-    "home": true,
-    "p_win": 0.768
-   },
-   "bye": false,
-   "odds": {
-    "wins": 12.0,
-    "losses": 5.0,
-    "playoff": 0.991,
-    "division": 0.139,
-    "top_seed": 0.0
-   }
-  },
-  {
-   "rank": 9,
    "team": "LA",
    "rating": 1586.3,
-   "rank_change": 0,
+   "rank_change": 1,
    "record": "8-7",
    "next": null,
    "bye": false,
    "odds": {
     "wins": 9.1,
     "losses": 7.9,
-    "playoff": 0.141,
+    "playoff": 0.154,
+    "division": 0.0,
+    "top_seed": 0.0
+   }
+  },
+  {
+   "rank": 9,
+   "team": "MIN",
+   "rating": 1578.1,
+   "rank_change": -1,
+   "record": "10-5",
+   "next": null,
+   "bye": false,
+   "odds": {
+    "wins": 11.1,
+    "losses": 5.9,
+    "playoff": 0.967,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12469,8 +12477,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.9,
     "losses": 6.1,
-    "playoff": 0.91,
-    "division": 0.118,
+    "playoff": 0.909,
+    "division": 0.115,
     "top_seed": 0.0
    }
   },
@@ -12489,16 +12497,32 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.0,
     "losses": 7.0,
-    "playoff": 0.864,
+    "playoff": 0.854,
     "division": 0.0,
     "top_seed": 0.0
    }
   },
   {
    "rank": 12,
+   "team": "CIN",
+   "rating": 1574.3,
+   "rank_change": 1,
+   "record": "10-5",
+   "next": null,
+   "bye": false,
+   "odds": {
+    "wins": 11.5,
+    "losses": 5.5,
+    "playoff": 0.976,
+    "division": 0.761,
+    "top_seed": 0.0
+   }
+  },
+  {
+   "rank": 13,
    "team": "PIT",
    "rating": 1568.1,
-   "rank_change": 0,
+   "rank_change": -1,
    "record": "8-5-1",
    "next": {
     "opp": "CAR",
@@ -12509,28 +12533,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.3,
     "losses": 6.7,
-    "playoff": 0.85,
-    "division": 0.226,
-    "top_seed": 0.0
-   }
-  },
-  {
-   "rank": 13,
-   "team": "CIN",
-   "rating": 1555.4,
-   "rank_change": 0,
-   "record": "9-5",
-   "next": {
-    "opp": "IND",
-    "home": false,
-    "p_win": 0.662
-   },
-   "bye": false,
-   "odds": {
-    "wins": 11.1,
-    "losses": 5.9,
-    "playoff": 0.923,
-    "division": 0.637,
+    "playoff": 0.84,
+    "division": 0.133,
     "top_seed": 0.0
    }
   },
@@ -12545,7 +12549,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.0,
     "losses": 8.0,
-    "playoff": 0.008,
+    "playoff": 0.007,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12565,8 +12569,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.7,
     "losses": 7.3,
-    "playoff": 0.995,
-    "division": 0.995,
+    "playoff": 0.994,
+    "division": 0.994,
     "top_seed": 0.0
    }
   },
@@ -12601,16 +12605,32 @@ window.SITE_DATA = {
    "odds": {
     "wins": 10.0,
     "losses": 7.0,
-    "playoff": 0.959,
-    "division": 0.959,
+    "playoff": 0.867,
+    "division": 0.867,
     "top_seed": 0.0
    }
   },
   {
    "rank": 18,
+   "team": "WAS",
+   "rating": 1488.8,
+   "rank_change": 1,
+   "record": "7-7-1",
+   "next": null,
+   "bye": false,
+   "odds": {
+    "wins": 8.4,
+    "losses": 8.6,
+    "playoff": 0.133,
+    "division": 0.133,
+    "top_seed": 0.0
+   }
+  },
+  {
+   "rank": 19,
    "team": "CLE",
    "rating": 1480.2,
-   "rank_change": 0,
+   "rank_change": -1,
    "record": "8-6",
    "next": {
     "opp": "BAL",
@@ -12621,28 +12641,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.5,
     "losses": 7.5,
-    "playoff": 0.454,
-    "division": 0.138,
-    "top_seed": 0.0
-   }
-  },
-  {
-   "rank": 19,
-   "team": "WAS",
-   "rating": 1453.6,
-   "rank_change": 0,
-   "record": "6-7-1",
-   "next": {
-    "opp": "MIN",
-    "home": false,
-    "p_win": 0.232
-   },
-   "bye": false,
-   "odds": {
-    "wins": 7.5,
-    "losses": 9.5,
-    "playoff": 0.042,
-    "division": 0.042,
+    "playoff": 0.422,
+    "division": 0.105,
     "top_seed": 0.0
    }
   },
@@ -12659,8 +12659,8 @@ window.SITE_DATA = {
    },
    "bye": false,
    "odds": {
-    "wins": 6.2,
-    "losses": 10.8,
+    "wins": 6.1,
+    "losses": 10.9,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12679,8 +12679,8 @@ window.SITE_DATA = {
    },
    "bye": false,
    "odds": {
-    "wins": 5.7,
-    "losses": 11.3,
+    "wins": 5.6,
+    "losses": 11.4,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12699,10 +12699,10 @@ window.SITE_DATA = {
    },
    "bye": false,
    "odds": {
-    "wins": 6.4,
-    "losses": 10.6,
-    "playoff": 0.005,
-    "division": 0.005,
+    "wins": 6.5,
+    "losses": 10.5,
+    "playoff": 0.006,
+    "division": 0.006,
     "top_seed": 0.0
    }
   },
@@ -12719,8 +12719,8 @@ window.SITE_DATA = {
    },
    "bye": false,
    "odds": {
-    "wins": 5.7,
-    "losses": 11.3,
+    "wins": 5.8,
+    "losses": 11.2,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12768,29 +12768,9 @@ window.SITE_DATA = {
   },
   {
    "rank": 26,
-   "team": "IND",
-   "rating": 1390.9,
-   "rank_change": 0,
-   "record": "4-10",
-   "next": {
-    "opp": "CIN",
-    "home": true,
-    "p_win": 0.338
-   },
-   "bye": false,
-   "odds": {
-    "wins": 4.9,
-    "losses": 12.1,
-    "playoff": 0.0,
-    "division": 0.0,
-    "top_seed": 0.0
-   }
-  },
-  {
-   "rank": 27,
    "team": "LAC",
    "rating": 1383.5,
-   "rank_change": 0,
+   "rank_change": 1,
    "record": "2-12",
    "next": {
     "opp": "MIA",
@@ -12801,6 +12781,22 @@ window.SITE_DATA = {
    "odds": {
     "wins": 3.0,
     "losses": 14.0,
+    "playoff": 0.0,
+    "division": 0.0,
+    "top_seed": 0.0
+   }
+  },
+  {
+   "rank": 27,
+   "team": "IND",
+   "rating": 1371.9,
+   "rank_change": -1,
+   "record": "4-11",
+   "next": null,
+   "bye": false,
+   "odds": {
+    "wins": 4.5,
+    "losses": 12.5,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12835,8 +12831,8 @@ window.SITE_DATA = {
    "next": null,
    "bye": false,
    "odds": {
-    "wins": 4.4,
-    "losses": 12.6,
+    "wins": 4.3,
+    "losses": 12.7,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -13391,7 +13387,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1555.4
+    1574.3
    ]
   ],
   "CLE": [
@@ -13881,7 +13877,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1390.9
+    1371.9
    ]
   ],
   "JAX": [
@@ -14371,7 +14367,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1613.4
+    1578.1
    ]
   ],
   "NE": [
@@ -15141,7 +15137,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1453.6
+    1488.8
    ]
   ]
  },
@@ -15153,16 +15149,16 @@ window.SITE_DATA = {
  },
  "example": {
   "week": 16,
-  "home": "CHI",
-  "away": "GB",
-  "home_rating": 1667,
-  "away_rating": 1553,
+  "home": "MIN",
+  "away": "WAS",
+  "home_rating": 1613,
+  "away_rating": 1454,
   "home_field": 48,
-  "gap": 162,
-  "p_home": 0.717,
-  "home_score": 21,
-  "away_score": 19,
-  "home_after": 1672,
-  "away_after": 1547
+  "gap": 208,
+  "p_home": 0.768,
+  "home_score": 10,
+  "away_score": 17,
+  "home_after": 1578,
+  "away_after": 1489
  }
 };

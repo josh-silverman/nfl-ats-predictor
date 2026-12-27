@@ -1,0 +1,2 @@
+mode,season,week,game_id,kickoff_et,home_team,away_team,location,home_elo,away_elo,elo_spread,p_elo,p_v2,home_moneyline,away_moneyline,p_market_at_pull,spread_line_at_pull,pulled_at_et,games_skipped_already_started,home_qb,home_qb_out,home_qb_reason,home_roster_week,away_qb,away_qb_out,away_qb_reason,away_roster_week,qb_pts,elo_spread_qb,p_elo_qb
+qb,2026,16,2026_16_NYG_DET,2026-12-28 20:15,DET,NYG,Home,1651.3,1495.4,8.2,0.7638,0.7401,-289.0,236.0,0.714,6.0,2026-12-27 13:31:59,0,Jared Goff,0,,16,J.J. McCarthy,0,,16,90,8.2,0.7638

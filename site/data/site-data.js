@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 27, 2026 12:23 PM ET",
+  "generated": "Dec 27, 2026 1:32 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -11450,8 +11450,8 @@ window.SITE_DATA = {
    "qb_lock": {
     "locked": true,
     "before_kickoff": true,
-    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/f1195fe8e983f72d2b2ff12103be119c8b3e2b79",
-    "text": "QB update locked Sat Dec 26, 1:15 PM ET, before kickoff"
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/2971ec53a1840ba20756ef411b81c303ba877826",
+    "text": "QB update locked Sun Dec 27, 1:32 PM ET, before kickoff"
    },
    "games": [
     {
@@ -11759,7 +11759,7 @@ window.SITE_DATA = {
      "our_line": "NO \u22121.5",
      "expected_margin": 1.5,
      "vegas_line_at_lock": "NO \u22126.0",
-     "closing_line": null,
+     "closing_line": "NO \u22127.5",
      "big_gap": false,
      "home_side": {
       "team": "NO",
@@ -11809,7 +11809,7 @@ window.SITE_DATA = {
      "our_line": "CAR \u22120.3",
      "expected_margin": 0.3,
      "vegas_line_at_lock": "CAR \u22123.0",
-     "closing_line": null,
+     "closing_line": "CAR \u22123.0",
      "big_gap": false,
      "home_side": {
       "team": "PIT",
@@ -11859,7 +11859,7 @@ window.SITE_DATA = {
      "our_line": "Pick'em",
      "expected_margin": 0.0,
      "vegas_line_at_lock": "BAL \u22123.0",
-     "closing_line": null,
+     "closing_line": "BAL \u22123.0",
      "big_gap": false,
      "home_side": {
       "team": "BAL",
@@ -11900,7 +11900,7 @@ window.SITE_DATA = {
      "our_line": "LAC \u22121.3",
      "expected_margin": 1.3,
      "vegas_line_at_lock": "LAC \u22124.5",
-     "closing_line": null,
+     "closing_line": "LAC \u22124.5",
      "big_gap": false,
      "home_side": {
       "team": "MIA",
@@ -11944,7 +11944,7 @@ window.SITE_DATA = {
      "our_line": "NE \u22124.9",
      "expected_margin": 4.9,
      "vegas_line_at_lock": "NYJ \u22121.5",
-     "closing_line": null,
+     "closing_line": "NYJ \u22122.5",
      "big_gap": true,
      "home_side": {
       "team": "NYJ",
@@ -11985,7 +11985,7 @@ window.SITE_DATA = {
      "our_line": "TB \u22123.1",
      "expected_margin": 3.1,
      "vegas_line_at_lock": "TB \u22123.0",
-     "closing_line": null,
+     "closing_line": "TB \u22123.0",
      "big_gap": false,
      "home_side": {
       "team": "ATL",

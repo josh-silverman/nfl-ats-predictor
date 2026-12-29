@@ -4,7 +4,7 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 28, 2026 4:30 PM ET",
+  "generated": "Dec 29, 2026 1:50 PM ET",
   "current_week": 16
  },
  "teams": {
@@ -12215,7 +12215,7 @@ window.SITE_DATA = {
      "our_line": "DET \u22128.2",
      "expected_margin": 8.2,
      "vegas_line_at_lock": "DET \u22126.0",
-     "closing_line": null,
+     "closing_line": "DET \u22127.0",
      "big_gap": false,
      "home_side": {
       "team": "DET",
@@ -12237,7 +12237,13 @@ window.SITE_DATA = {
       "qb_teams": [],
       "edge": 204
      },
-     "result": null,
+     "result": {
+      "home_score": 17,
+      "away_score": 10,
+      "winner": "DET",
+      "we_were_right": true,
+      "vegas_was_right": true
+     },
      "qb_adjusted": true,
      "rest": null,
      "qb_out": []
@@ -12246,7 +12252,7 @@ window.SITE_DATA = {
   }
  ],
  "record": {
-  "games": 159,
+  "games": 160,
   "by_week": [
    {
     "week": 6,
@@ -12320,16 +12326,16 @@ window.SITE_DATA = {
    },
    {
     "week": 16,
-    "games": 159,
-    "ours": 106,
-    "vegas": 111,
-    "vegas_games": 159
+    "games": 160,
+    "ours": 107,
+    "vegas": 112,
+    "vegas_games": 160
    }
   ],
   "extra": [
-   "When we disagreed with Vegas by a point or more, the betting line later moved our way in 23 of 47 games where it moved (71 didn't move). About half would mean no edge.",
+   "When we disagreed with Vegas by a point or more, the betting line later moved our way in 24 of 48 games where it moved (71 didn't move). About half would mean no edge.",
    "Honest range for our hit rate so far: 59% to 74% (small samples swing a lot).",
-   "When we gave a team 60%+ to win, we expected about 72% of them to win. 70% did (82 of 117).",
+   "When we gave a team 60%+ to win, we expected about 72% of them to win. 70% did (83 of 118).",
    "Full details: reports/live_2026.md on GitHub."
   ],
   "calibration": [
@@ -12347,9 +12353,9 @@ window.SITE_DATA = {
    },
    {
     "label": "70\u201380%",
-    "games": 38,
-    "expected": 0.742,
-    "actual": 0.763
+    "games": 39,
+    "expected": 0.743,
+    "actual": 0.769
    },
    {
     "label": "80%+",
@@ -12389,7 +12395,7 @@ window.SITE_DATA = {
     "losses": 2.2,
     "playoff": 1.0,
     "division": 1.0,
-    "top_seed": 0.935
+    "top_seed": 0.93
    }
   },
   {
@@ -12404,7 +12410,7 @@ window.SITE_DATA = {
     "wins": 13.2,
     "losses": 3.8,
     "playoff": 1.0,
-    "division": 0.626,
+    "division": 0.588,
     "top_seed": 0.042
    }
   },
@@ -12443,21 +12449,17 @@ window.SITE_DATA = {
   {
    "rank": 6,
    "team": "DET",
-   "rating": 1651.3,
+   "rating": 1660.3,
    "rank_change": -1,
-   "record": "11-3",
-   "next": {
-    "opp": "NYG",
-    "home": true,
-    "p_win": 0.764
-   },
+   "record": "12-3",
+   "next": null,
    "bye": false,
    "odds": {
-    "wins": 12.7,
-    "losses": 4.3,
+    "wins": 13.0,
+    "losses": 4.0,
     "playoff": 1.0,
-    "division": 0.374,
-    "top_seed": 0.023
+    "division": 0.412,
+    "top_seed": 0.029
    }
   },
   {
@@ -12472,7 +12474,7 @@ window.SITE_DATA = {
     "wins": 12.4,
     "losses": 4.6,
     "playoff": 1.0,
-    "division": 0.774,
+    "division": 0.78,
     "top_seed": 0.0
    }
   },
@@ -12488,7 +12490,7 @@ window.SITE_DATA = {
     "wins": 11.6,
     "losses": 5.4,
     "playoff": 0.999,
-    "division": 0.226,
+    "division": 0.22,
     "top_seed": 0.0
    }
   },
@@ -12503,7 +12505,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.1,
     "losses": 7.9,
-    "playoff": 0.172,
+    "playoff": 0.171,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12535,8 +12537,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 11.4,
     "losses": 5.6,
-    "playoff": 0.991,
-    "division": 0.925,
+    "playoff": 0.993,
+    "division": 0.928,
     "top_seed": 0.0
    }
   },
@@ -12567,7 +12569,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.0,
     "losses": 8.0,
-    "playoff": 0.008,
+    "playoff": 0.007,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12583,8 +12585,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.8,
     "losses": 7.2,
-    "playoff": 0.876,
-    "division": 0.034,
+    "playoff": 0.869,
+    "division": 0.033,
     "top_seed": 0.0
    }
   },
@@ -12599,7 +12601,7 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.3,
     "losses": 7.7,
-    "playoff": 0.816,
+    "playoff": 0.817,
     "division": 0.0,
     "top_seed": 0.0
    }
@@ -12622,37 +12624,33 @@ window.SITE_DATA = {
   },
   {
    "rank": 17,
-   "team": "NYG",
-   "rating": 1495.4,
-   "rank_change": 0,
-   "record": "8-5-1",
-   "next": {
-    "opp": "DET",
-    "home": false,
-    "p_win": 0.236
-   },
-   "bye": false,
-   "odds": {
-    "wins": 10.0,
-    "losses": 7.0,
-    "playoff": 0.868,
-    "division": 0.868,
-    "top_seed": 0.0
-   }
-  },
-  {
-   "rank": 18,
    "team": "WAS",
    "rating": 1488.8,
-   "rank_change": 1,
+   "rank_change": 2,
    "record": "7-7-1",
    "next": null,
    "bye": false,
    "odds": {
     "wins": 8.4,
     "losses": 8.6,
-    "playoff": 0.132,
-    "division": 0.132,
+    "playoff": 0.167,
+    "division": 0.167,
+    "top_seed": 0.0
+   }
+  },
+  {
+   "rank": 18,
+   "team": "NYG",
+   "rating": 1486.4,
+   "rank_change": -1,
+   "record": "8-6-1",
+   "next": null,
+   "bye": false,
+   "odds": {
+    "wins": 9.8,
+    "losses": 7.2,
+    "playoff": 0.833,
+    "division": 0.833,
     "top_seed": 0.0
    }
   },
@@ -12667,8 +12665,8 @@ window.SITE_DATA = {
    "odds": {
     "wins": 9.0,
     "losses": 8.0,
-    "playoff": 0.316,
-    "division": 0.041,
+    "playoff": 0.321,
+    "division": 0.039,
     "top_seed": 0.0
    }
   },
@@ -12761,8 +12759,8 @@ window.SITE_DATA = {
    "next": null,
    "bye": false,
    "odds": {
-    "wins": 3.5,
-    "losses": 13.5,
+    "wins": 3.4,
+    "losses": 13.6,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12825,8 +12823,8 @@ window.SITE_DATA = {
    "next": null,
    "bye": false,
    "odds": {
-    "wins": 4.3,
-    "losses": 12.7,
+    "wins": 4.4,
+    "losses": 12.6,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -13649,7 +13647,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1651.3
+    1660.3
    ]
   ],
   "GB": [
@@ -14559,7 +14557,7 @@ window.SITE_DATA = {
    ],
    [
     16,
-    1495.4
+    1486.4
    ]
   ],
   "NYJ": [

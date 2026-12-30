@@ -4,8 +4,8 @@ window.SITE_DATA = {
   "title": "Josh's NFL Elo",
   "season": 2026,
   "repo": "https://github.com/josh-silverman/nfl-ats-predictor",
-  "generated": "Dec 29, 2026 1:50 PM ET",
-  "current_week": 16
+  "generated": "Dec 30, 2026 3:20 PM ET",
+  "current_week": 17
  },
  "teams": {
   "ARI": {
@@ -12249,6 +12249,699 @@ window.SITE_DATA = {
      "qb_out": []
     }
    ]
+  },
+  {
+   "week": 17,
+   "mode": "live",
+   "lock": {
+    "locked": true,
+    "before_kickoff": true,
+    "url": "https://github.com/josh-silverman/nfl-ats-predictor/commit/a964d94f0d137f0b1527599046c5e5f5f885782d",
+    "text": "Locked Wed Dec 30, 3:20 PM ET, before kickoff"
+   },
+   "qb_lock": null,
+   "games": [
+    {
+     "game_id": "2026_17_BAL_CIN",
+     "home": "CIN",
+     "away": "BAL",
+     "neutral": false,
+     "kickoff": "Thu Dec 31 \u00b7 8:15 PM ET",
+     "day_group": "Thursday night",
+     "p_home": 0.734,
+     "p_vegas_home": 0.808,
+     "favorite": "CIN",
+     "confidence": "Favored",
+     "our_line": "CIN \u22127.0",
+     "expected_margin": 7.0,
+     "vegas_line_at_lock": "CIN \u221210.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "CIN",
+      "rank": 11,
+      "record": "10-5",
+      "last": "W 41\u201323 @ IND"
+     },
+     "away_side": {
+      "team": "BAL",
+      "rank": 22,
+      "record": "5-9-1",
+      "last": "W 23\u201320 vs CLE"
+     },
+     "why": {
+      "home_rating": 1574,
+      "away_rating": 1446,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": 176
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_WAS_JAX",
+     "home": "JAX",
+     "away": "WAS",
+     "neutral": false,
+     "kickoff": "Sat Jan 2 \u00b7 4:30 PM ET",
+     "day_group": "Saturday",
+     "p_home": 0.78,
+     "p_vegas_home": 0.724,
+     "favorite": "JAX",
+     "confidence": "High confidence",
+     "our_line": "JAX \u22128.8",
+     "expected_margin": 8.8,
+     "vegas_line_at_lock": "JAX \u22126.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "JAX",
+      "rank": 5,
+      "record": "11-4",
+      "last": "W 30\u201324 @ DAL"
+     },
+     "away_side": {
+      "team": "WAS",
+      "rank": 17,
+      "record": "7-7-1",
+      "last": "W 17\u201310 @ MIN"
+     },
+     "why": {
+      "home_rating": 1660,
+      "away_rating": 1489,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": 220
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_KC_LAC",
+     "home": "LAC",
+     "away": "KC",
+     "neutral": false,
+     "kickoff": "Sat Jan 2 \u00b7 8:00 PM ET",
+     "day_group": "Saturday",
+     "p_home": 0.276,
+     "p_vegas_home": 0.229,
+     "favorite": "KC",
+     "confidence": "Favored",
+     "our_line": "KC \u22126.7",
+     "expected_margin": 6.7,
+     "vegas_line_at_lock": "KC \u22127.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "LAC",
+      "rank": 25,
+      "record": "3-12",
+      "last": "W 22\u201320 @ MIA"
+     },
+     "away_side": {
+      "team": "KC",
+      "rank": 8,
+      "record": "10-5",
+      "last": "W 20\u20139 vs SF"
+     },
+     "why": {
+      "home_rating": 1393,
+      "away_rating": 1609,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -168
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_BUF_MIA",
+     "home": "MIA",
+     "away": "BUF",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.093,
+     "p_vegas_home": 0.103,
+     "favorite": "BUF",
+     "confidence": "High confidence",
+     "our_line": "BUF \u221215.8",
+     "expected_margin": 15.8,
+     "vegas_line_at_lock": "BUF \u221215.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "MIA",
+      "rank": 32,
+      "record": "1-14",
+      "last": "L 20\u201322 vs LAC"
+     },
+     "away_side": {
+      "team": "BUF",
+      "rank": 1,
+      "record": "13-2",
+      "last": "W 24\u201320 @ DEN"
+     },
+     "why": {
+      "home_rating": 1294,
+      "away_rating": 1737,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -396
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_IND_CLE",
+     "home": "CLE",
+     "away": "IND",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.694,
+     "p_vegas_home": 0.699,
+     "favorite": "CLE",
+     "confidence": "Favored",
+     "our_line": "CLE \u22125.7",
+     "expected_margin": 5.7,
+     "vegas_line_at_lock": "CLE \u22125.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "CLE",
+      "rank": 19,
+      "record": "8-7",
+      "last": "L 20\u201323 @ BAL"
+     },
+     "away_side": {
+      "team": "IND",
+      "rank": 27,
+      "record": "4-11",
+      "last": "L 23\u201341 vs CIN"
+     },
+     "why": {
+      "home_rating": 1466,
+      "away_rating": 1372,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": 142
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_LA_TB",
+     "home": "TB",
+     "away": "LA",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.388,
+     "p_vegas_home": 0.365,
+     "favorite": "LA",
+     "confidence": "Lean",
+     "our_line": "LA \u22123.2",
+     "expected_margin": 3.2,
+     "vegas_line_at_lock": "LA \u22123.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "TB",
+      "rank": 20,
+      "record": "6-9",
+      "last": "W 26\u20139 @ ATL"
+     },
+     "away_side": {
+      "team": "LA",
+      "rank": 9,
+      "record": "8-7",
+      "last": "L 13\u201320 @ SEA"
+     },
+     "why": {
+      "home_rating": 1459,
+      "away_rating": 1586,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -80
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_MIN_NYJ",
+     "home": "NYJ",
+     "away": "MIN",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.395,
+     "p_vegas_home": 0.358,
+     "favorite": "MIN",
+     "confidence": "Lean",
+     "our_line": "MIN \u22123.0",
+     "expected_margin": 3.0,
+     "vegas_line_at_lock": "MIN \u22124.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "NYJ",
+      "rank": 21,
+      "record": "6-9",
+      "last": "W 34\u20130 vs NE"
+     },
+     "away_side": {
+      "team": "MIN",
+      "rank": 10,
+      "record": "10-5",
+      "last": "L 10\u201317 vs WAS"
+     },
+     "why": {
+      "home_rating": 1456,
+      "away_rating": 1578,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -74
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_NO_ATL",
+     "home": "ATL",
+     "away": "NO",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.368,
+     "p_vegas_home": 0.435,
+     "favorite": "NO",
+     "confidence": "Lean",
+     "our_line": "NO \u22123.8",
+     "expected_margin": 3.8,
+     "vegas_line_at_lock": "NO \u22122.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "ATL",
+      "rank": 28,
+      "record": "4-11",
+      "last": "L 9\u201326 vs TB"
+     },
+     "away_side": {
+      "team": "NO",
+      "rank": 24,
+      "record": "5-10",
+      "last": "W 41\u201316 vs ARI"
+     },
+     "why": {
+      "home_rating": 1363,
+      "away_rating": 1415,
+      "home_field": 48,
+      "qb_pts": 90,
+      "qb_teams": [
+       "ATL"
+      ],
+      "edge": -94
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": [
+      {
+       "team": "ATL",
+       "player": "Michael Penix Jr.",
+       "reason": "injured reserve",
+       "in_pick": true
+      }
+     ]
+    },
+    {
+     "game_id": "2026_17_NYG_DAL",
+     "home": "DAL",
+     "away": "NYG",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.482,
+     "p_vegas_home": 0.591,
+     "favorite": "NYG",
+     "confidence": "Toss-up",
+     "our_line": "NYG \u22120.5",
+     "expected_margin": 0.5,
+     "vegas_line_at_lock": "DAL \u22123.0",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "DAL",
+      "rank": 23,
+      "record": "5-10",
+      "last": "L 24\u201330 vs JAX"
+     },
+     "away_side": {
+      "team": "NYG",
+      "rank": 18,
+      "record": "8-6-1",
+      "last": "L 10\u201317 @ DET"
+     },
+     "why": {
+      "home_rating": 1426,
+      "away_rating": 1486,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -13
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_PIT_TEN",
+     "home": "TEN",
+     "away": "PIT",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.272,
+     "p_vegas_home": 0.443,
+     "favorite": "PIT",
+     "confidence": "Favored",
+     "our_line": "PIT \u22126.8",
+     "expected_margin": 6.8,
+     "vegas_line_at_lock": "PIT \u22122.5",
+     "closing_line": null,
+     "big_gap": true,
+     "home_side": {
+      "team": "TEN",
+      "rank": 30,
+      "record": "3-12",
+      "last": "L 10\u201316 @ LV"
+     },
+     "away_side": {
+      "team": "PIT",
+      "rank": 14,
+      "record": "8-6-1",
+      "last": "L 6\u201316 vs CAR"
+     },
+     "why": {
+      "home_rating": 1318,
+      "away_rating": 1537,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -171
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_SEA_CAR",
+     "home": "CAR",
+     "away": "SEA",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 1:00 PM ET",
+     "day_group": "Sunday early",
+     "p_home": 0.418,
+     "p_vegas_home": 0.378,
+     "favorite": "SEA",
+     "confidence": "Lean",
+     "our_line": "SEA \u22122.3",
+     "expected_margin": 2.3,
+     "vegas_line_at_lock": "SEA \u22123.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "CAR",
+      "rank": 12,
+      "record": "9-6",
+      "last": "W 16\u20136 @ PIT"
+     },
+     "away_side": {
+      "team": "SEA",
+      "rank": 4,
+      "record": "10-5",
+      "last": "W 20\u201313 vs LA"
+     },
+     "why": {
+      "home_rating": 1564,
+      "away_rating": 1669,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -58
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_LV_ARI",
+     "home": "ARI",
+     "away": "LV",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 4:05 PM ET",
+     "day_group": "Sunday late",
+     "p_home": 0.452,
+     "p_vegas_home": 0.302,
+     "favorite": "LV",
+     "confidence": "Toss-up",
+     "our_line": "LV \u22121.4",
+     "expected_margin": 1.4,
+     "vegas_line_at_lock": "LV \u22125.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "ARI",
+      "rank": 31,
+      "record": "4-11",
+      "last": "L 16\u201341 @ NO"
+     },
+     "away_side": {
+      "team": "LV",
+      "rank": 26,
+      "record": "6-9",
+      "last": "W 16\u201310 vs TEN"
+     },
+     "why": {
+      "home_rating": 1295,
+      "away_rating": 1377,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -34
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_DET_CHI",
+     "home": "CHI",
+     "away": "DET",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 4:25 PM ET",
+     "day_group": "Sunday late",
+     "p_home": 0.586,
+     "p_vegas_home": 0.668,
+     "favorite": "CHI",
+     "confidence": "Lean",
+     "our_line": "CHI \u22122.4",
+     "expected_margin": 2.4,
+     "vegas_line_at_lock": "CHI \u22125.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "CHI",
+      "rank": 3,
+      "record": "12-3",
+      "last": "W 21\u201319 vs GB"
+     },
+     "away_side": {
+      "team": "DET",
+      "rank": 6,
+      "record": "12-3",
+      "last": "W 17\u201310 vs NYG"
+     },
+     "why": {
+      "home_rating": 1672,
+      "away_rating": 1660,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": 60
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": {
+      "home": 9,
+      "away": 6
+     },
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_PHI_SF",
+     "home": "SF",
+     "away": "PHI",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 4:25 PM ET",
+     "day_group": "Sunday late",
+     "p_home": 0.939,
+     "p_vegas_home": 0.909,
+     "favorite": "SF",
+     "confidence": "High confidence",
+     "our_line": "SF \u221218.9",
+     "expected_margin": 18.9,
+     "vegas_line_at_lock": "SF \u221216.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "SF",
+      "rank": 2,
+      "record": "13-2",
+      "last": "L 9\u201320 @ KC"
+     },
+     "away_side": {
+      "team": "PHI",
+      "rank": 29,
+      "record": "4-11",
+      "last": "L 13\u201317 vs HOU"
+     },
+     "why": {
+      "home_rating": 1690,
+      "away_rating": 1354,
+      "home_field": 48,
+      "qb_pts": 90,
+      "qb_teams": [
+       "PHI"
+      ],
+      "edge": 474
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": {
+      "home": 7,
+      "away": 10
+     },
+     "qb_out": [
+      {
+       "team": "PHI",
+       "player": "Joe Milton III",
+       "reason": "injured reserve",
+       "in_pick": true
+      }
+     ]
+    },
+    {
+     "game_id": "2026_17_DEN_NE",
+     "home": "NE",
+     "away": "DEN",
+     "neutral": false,
+     "kickoff": "Sun Jan 3 \u00b7 8:20 PM ET",
+     "day_group": "Sunday night",
+     "p_home": 0.433,
+     "p_vegas_home": 0.427,
+     "favorite": "DEN",
+     "confidence": "Lean",
+     "our_line": "DEN \u22121.9",
+     "expected_margin": 1.9,
+     "vegas_line_at_lock": "DEN \u22122.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "NE",
+      "rank": 15,
+      "record": "8-7",
+      "last": "L 0\u201334 @ NYJ"
+     },
+     "away_side": {
+      "team": "DEN",
+      "rank": 7,
+      "record": "11-4",
+      "last": "L 20\u201324 vs BUF"
+     },
+     "why": {
+      "home_rating": 1525,
+      "away_rating": 1620,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": -47
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    },
+    {
+     "game_id": "2026_17_HOU_GB",
+     "home": "GB",
+     "away": "HOU",
+     "neutral": false,
+     "kickoff": "Mon Jan 4 \u00b7 8:15 PM ET",
+     "day_group": "Monday night",
+     "p_home": 0.609,
+     "p_vegas_home": 0.611,
+     "favorite": "GB",
+     "confidence": "Lean",
+     "our_line": "GB \u22123.1",
+     "expected_margin": 3.1,
+     "vegas_line_at_lock": "GB \u22123.5",
+     "closing_line": null,
+     "big_gap": false,
+     "home_side": {
+      "team": "GB",
+      "rank": 13,
+      "record": "8-7",
+      "last": "L 19\u201321 @ CHI"
+     },
+     "away_side": {
+      "team": "HOU",
+      "rank": 16,
+      "record": "6-9",
+      "last": "W 17\u201313 @ PHI"
+     },
+     "why": {
+      "home_rating": 1547,
+      "away_rating": 1518,
+      "home_field": 48,
+      "qb_pts": 0,
+      "qb_teams": [],
+      "edge": 77
+     },
+     "result": null,
+     "qb_adjusted": true,
+     "rest": null,
+     "qb_out": []
+    }
+   ]
   }
  ],
  "record": {
@@ -12372,7 +13065,11 @@ window.SITE_DATA = {
    "rating": 1737.4,
    "rank_change": 0,
    "record": "13-2",
-   "next": null,
+   "next": {
+    "opp": "MIA",
+    "home": false,
+    "p_win": 0.907
+   },
    "bye": false,
    "odds": {
     "wins": 14.8,
@@ -12388,14 +13085,18 @@ window.SITE_DATA = {
    "rating": 1689.9,
    "rank_change": 0,
    "record": "13-2",
-   "next": null,
+   "next": {
+    "opp": "PHI",
+    "home": true,
+    "p_win": 0.939
+   },
    "bye": false,
    "odds": {
     "wins": 14.8,
     "losses": 2.2,
     "playoff": 1.0,
     "division": 1.0,
-    "top_seed": 0.93
+    "top_seed": 0.943
    }
   },
   {
@@ -12404,14 +13105,18 @@ window.SITE_DATA = {
    "rating": 1672.3,
    "rank_change": 0,
    "record": "12-3",
-   "next": null,
+   "next": {
+    "opp": "DET",
+    "home": true,
+    "p_win": 0.586
+   },
    "bye": false,
    "odds": {
     "wins": 13.2,
     "losses": 3.8,
     "playoff": 1.0,
     "division": 0.588,
-    "top_seed": 0.042
+    "top_seed": 0.033
    }
   },
   {
@@ -12420,7 +13125,11 @@ window.SITE_DATA = {
    "rating": 1669.3,
    "rank_change": 0,
    "record": "10-5",
-   "next": null,
+   "next": {
+    "opp": "CAR",
+    "home": false,
+    "p_win": 0.582
+   },
    "bye": false,
    "odds": {
     "wins": 11.1,
@@ -12436,7 +13145,11 @@ window.SITE_DATA = {
    "rating": 1660.5,
    "rank_change": 1,
    "record": "11-4",
-   "next": null,
+   "next": {
+    "opp": "WAS",
+    "home": true,
+    "p_win": 0.78
+   },
    "bye": false,
    "odds": {
     "wins": 12.6,
@@ -12452,14 +13165,18 @@ window.SITE_DATA = {
    "rating": 1660.3,
    "rank_change": -1,
    "record": "12-3",
-   "next": null,
+   "next": {
+    "opp": "CHI",
+    "home": false,
+    "p_win": 0.414
+   },
    "bye": false,
    "odds": {
     "wins": 13.0,
     "losses": 4.0,
     "playoff": 1.0,
     "division": 0.412,
-    "top_seed": 0.029
+    "top_seed": 0.024
    }
   },
   {
@@ -12468,7 +13185,11 @@ window.SITE_DATA = {
    "rating": 1619.8,
    "rank_change": 0,
    "record": "11-4",
-   "next": null,
+   "next": {
+    "opp": "NE",
+    "home": false,
+    "p_win": 0.567
+   },
    "bye": false,
    "odds": {
     "wins": 12.4,
@@ -12484,7 +13205,11 @@ window.SITE_DATA = {
    "rating": 1609.0,
    "rank_change": 2,
    "record": "10-5",
-   "next": null,
+   "next": {
+    "opp": "LAC",
+    "home": false,
+    "p_win": 0.724
+   },
    "bye": false,
    "odds": {
     "wins": 11.6,
@@ -12500,7 +13225,11 @@ window.SITE_DATA = {
    "rating": 1586.3,
    "rank_change": 0,
    "record": "8-7",
-   "next": null,
+   "next": {
+    "opp": "TB",
+    "home": false,
+    "p_win": 0.612
+   },
    "bye": false,
    "odds": {
     "wins": 9.1,
@@ -12516,7 +13245,11 @@ window.SITE_DATA = {
    "rating": 1578.1,
    "rank_change": -2,
    "record": "10-5",
-   "next": null,
+   "next": {
+    "opp": "NYJ",
+    "home": false,
+    "p_win": 0.605
+   },
    "bye": false,
    "odds": {
     "wins": 11.0,
@@ -12532,7 +13265,11 @@ window.SITE_DATA = {
    "rating": 1574.3,
    "rank_change": 2,
    "record": "10-5",
-   "next": null,
+   "next": {
+    "opp": "BAL",
+    "home": true,
+    "p_win": 0.734
+   },
    "bye": false,
    "odds": {
     "wins": 11.4,
@@ -12548,7 +13285,11 @@ window.SITE_DATA = {
    "rating": 1563.8,
    "rank_change": 3,
    "record": "9-6",
-   "next": null,
+   "next": {
+    "opp": "SEA",
+    "home": true,
+    "p_win": 0.418
+   },
    "bye": false,
    "odds": {
     "wins": 10.2,
@@ -12564,7 +13305,11 @@ window.SITE_DATA = {
    "rating": 1546.9,
    "rank_change": 1,
    "record": "8-7",
-   "next": null,
+   "next": {
+    "opp": "HOU",
+    "home": true,
+    "p_win": 0.609
+   },
    "bye": false,
    "odds": {
     "wins": 9.0,
@@ -12580,7 +13325,11 @@ window.SITE_DATA = {
    "rating": 1537.3,
    "rank_change": -2,
    "record": "8-6-1",
-   "next": null,
+   "next": {
+    "opp": "TEN",
+    "home": false,
+    "p_win": 0.728
+   },
    "bye": false,
    "odds": {
     "wins": 9.8,
@@ -12596,7 +13345,11 @@ window.SITE_DATA = {
    "rating": 1525.1,
    "rank_change": -4,
    "record": "8-7",
-   "next": null,
+   "next": {
+    "opp": "DEN",
+    "home": true,
+    "p_win": 0.433
+   },
    "bye": false,
    "odds": {
     "wins": 9.3,
@@ -12612,7 +13365,11 @@ window.SITE_DATA = {
    "rating": 1517.9,
    "rank_change": 0,
    "record": "6-9",
-   "next": null,
+   "next": {
+    "opp": "GB",
+    "home": false,
+    "p_win": 0.391
+   },
    "bye": false,
    "odds": {
     "wins": 7.2,
@@ -12628,13 +13385,17 @@ window.SITE_DATA = {
    "rating": 1488.8,
    "rank_change": 2,
    "record": "7-7-1",
-   "next": null,
+   "next": {
+    "opp": "JAX",
+    "home": false,
+    "p_win": 0.22
+   },
    "bye": false,
    "odds": {
     "wins": 8.4,
     "losses": 8.6,
-    "playoff": 0.167,
-    "division": 0.167,
+    "playoff": 0.166,
+    "division": 0.166,
     "top_seed": 0.0
    }
   },
@@ -12644,13 +13405,17 @@ window.SITE_DATA = {
    "rating": 1486.4,
    "rank_change": -1,
    "record": "8-6-1",
-   "next": null,
+   "next": {
+    "opp": "DAL",
+    "home": false,
+    "p_win": 0.518
+   },
    "bye": false,
    "odds": {
     "wins": 9.8,
     "losses": 7.2,
-    "playoff": 0.833,
-    "division": 0.833,
+    "playoff": 0.834,
+    "division": 0.834,
     "top_seed": 0.0
    }
   },
@@ -12660,7 +13425,11 @@ window.SITE_DATA = {
    "rating": 1466.4,
    "rank_change": -1,
    "record": "8-7",
-   "next": null,
+   "next": {
+    "opp": "IND",
+    "home": true,
+    "p_win": 0.694
+   },
    "bye": false,
    "odds": {
     "wins": 9.0,
@@ -12676,7 +13445,11 @@ window.SITE_DATA = {
    "rating": 1458.7,
    "rank_change": 2,
    "record": "6-9",
-   "next": null,
+   "next": {
+    "opp": "LA",
+    "home": true,
+    "p_win": 0.388
+   },
    "bye": false,
    "odds": {
     "wins": 6.9,
@@ -12692,7 +13465,11 @@ window.SITE_DATA = {
    "rating": 1456.2,
    "rank_change": 2,
    "record": "6-9",
-   "next": null,
+   "next": {
+    "opp": "MIN",
+    "home": true,
+    "p_win": 0.395
+   },
    "bye": false,
    "odds": {
     "wins": 6.5,
@@ -12708,7 +13485,11 @@ window.SITE_DATA = {
    "rating": 1446.3,
    "rank_change": -1,
    "record": "5-9-1",
-   "next": null,
+   "next": {
+    "opp": "CIN",
+    "home": false,
+    "p_win": 0.266
+   },
    "bye": false,
    "odds": {
     "wins": 6.2,
@@ -12724,7 +13505,11 @@ window.SITE_DATA = {
    "rating": 1425.7,
    "rank_change": -3,
    "record": "5-10",
-   "next": null,
+   "next": {
+    "opp": "NYG",
+    "home": true,
+    "p_win": 0.482
+   },
    "bye": false,
    "odds": {
     "wins": 5.8,
@@ -12740,11 +13525,15 @@ window.SITE_DATA = {
    "rating": 1415.4,
    "rank_change": 0,
    "record": "5-10",
-   "next": null,
+   "next": {
+    "opp": "ATL",
+    "home": false,
+    "p_win": 0.632
+   },
    "bye": false,
    "odds": {
-    "wins": 6.0,
-    "losses": 11.0,
+    "wins": 6.1,
+    "losses": 10.9,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12756,7 +13545,11 @@ window.SITE_DATA = {
    "rating": 1393.3,
    "rank_change": 2,
    "record": "3-12",
-   "next": null,
+   "next": {
+    "opp": "KC",
+    "home": true,
+    "p_win": 0.276
+   },
    "bye": false,
    "odds": {
     "wins": 3.4,
@@ -12772,7 +13565,11 @@ window.SITE_DATA = {
    "rating": 1377.2,
    "rank_change": 3,
    "record": "6-9",
-   "next": null,
+   "next": {
+    "opp": "ARI",
+    "home": false,
+    "p_win": 0.548
+   },
    "bye": false,
    "odds": {
     "wins": 6.7,
@@ -12788,7 +13585,11 @@ window.SITE_DATA = {
    "rating": 1371.9,
    "rank_change": -1,
    "record": "4-11",
-   "next": null,
+   "next": {
+    "opp": "CLE",
+    "home": false,
+    "p_win": 0.306
+   },
    "bye": false,
    "odds": {
     "wins": 4.5,
@@ -12804,11 +13605,15 @@ window.SITE_DATA = {
    "rating": 1363.4,
    "rank_change": -3,
    "record": "4-11",
-   "next": null,
+   "next": {
+    "opp": "NO",
+    "home": true,
+    "p_win": 0.368
+   },
    "bye": false,
    "odds": {
-    "wins": 4.7,
-    "losses": 12.3,
+    "wins": 4.6,
+    "losses": 12.4,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12820,11 +13625,15 @@ window.SITE_DATA = {
    "rating": 1354.4,
    "rank_change": -1,
    "record": "4-11",
-   "next": null,
+   "next": {
+    "opp": "SF",
+    "home": false,
+    "p_win": 0.061
+   },
    "bye": false,
    "odds": {
-    "wins": 4.4,
-    "losses": 12.6,
+    "wins": 4.3,
+    "losses": 12.7,
     "playoff": 0.0,
     "division": 0.0,
     "top_seed": 0.0
@@ -12836,7 +13645,11 @@ window.SITE_DATA = {
    "rating": 1318.5,
    "rank_change": 0,
    "record": "3-12",
-   "next": null,
+   "next": {
+    "opp": "PIT",
+    "home": true,
+    "p_win": 0.272
+   },
    "bye": false,
    "odds": {
     "wins": 3.5,
@@ -12852,7 +13665,11 @@ window.SITE_DATA = {
    "rating": 1295.4,
    "rank_change": 0,
    "record": "4-11",
-   "next": null,
+   "next": {
+    "opp": "LV",
+    "home": true,
+    "p_win": 0.452
+   },
    "bye": false,
    "odds": {
     "wins": 4.6,
@@ -12868,7 +13685,11 @@ window.SITE_DATA = {
    "rating": 1293.6,
    "rank_change": 0,
    "record": "1-14",
-   "next": null,
+   "next": {
+    "opp": "BUF",
+    "home": true,
+    "p_win": 0.093
+   },
    "bye": false,
    "odds": {
     "wins": 1.3,
